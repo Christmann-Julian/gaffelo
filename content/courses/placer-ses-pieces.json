@@ -1,0 +1,86 @@
+{
+  "order": 6,
+  "category": "strategy",
+  "free": true,
+  "minElo": 800,
+  "maxElo": 1200,
+  "minutes": 12,
+  "title": {
+    "fr": "Placer ses pièces",
+    "en": "Placing your pieces"
+  },
+  "steps": [
+    {
+      "fen": "rnbqkbnr/pppp1ppp/8/4p3/4P3/8/PPPP1PPP/RNBQKBNR w KQkq - 0 2",
+      "lastMove": "e7e5",
+      "say": {
+        "fr": "Une pièce est forte quand elle agit sur le centre.",
+        "en": "A piece is strong when it acts on the center."
+      },
+      "question": {
+        "fr": "Quel coup développe vers le centre ?",
+        "en": "Which move develops toward the center?"
+      },
+      "choices": ["g1f3", "g1h3", "b1a3"],
+      "answer": "g1f3",
+      "explanation": {
+        "fr": "En f3, le cavalier contrôle quatre cases du centre et attaque e5. Au bord, il en contrôle deux fois moins.",
+        "en": "On f3, the knight looks at the center and attacks e5. On the edge, it controls half as many squares."
+      }
+    },
+    {
+      "fen": "rnbqkbnr/ppp2ppp/4p3/3p4/2PP4/8/PP2PPPP/RNBQKBNR w KQkq - 0 3",
+      "lastMove": "e7e6",
+      "say": {
+        "fr": "Développe le cavalier dame sur sa meilleure case.",
+        "en": "Develop the queen's knight to its best square."
+      },
+      "question": {
+        "fr": "Où va le cavalier b1 ?",
+        "en": "Where does the b1 knight go?"
+      },
+      "choices": ["b1a3", "b1d2", "b1c3"],
+      "answer": "b1c3",
+      "explanation": {
+        "fr": "En c3, il attaque d5. En d2, il gênerait le fou c1.",
+        "en": "On c3, it attacks d5. On d2, it would block the c1 bishop."
+      }
+    },
+    {
+      "fen": "r4rk1/ppp2ppp/2n5/8/8/2N5/PPP2PPP/R4RK1 w - - 0 1",
+      "lastMove": null,
+      "say": {
+        "fr": "Une tour a besoin d'une colonne sans pion.",
+        "en": "A rook needs a file without pawns."
+      },
+      "question": {
+        "fr": "Où place-tu la tour a1 ?",
+        "en": "Where do you put the a1 rook?"
+      },
+      "choices": ["a2a4", "a1d1", "a1b1"],
+      "answer": "a1d1",
+      "explanation": {
+        "fr": "La colonne d est ouverte : depuis d1, la tour surveille huit cases.",
+        "en": "The d-file is open: from d1, the rook controls the whole file."
+      }
+    },
+    {
+      "fen": "r1bqkb1r/1ppp1ppp/p1n2n2/4p3/B3P3/5N2/PPPP1PPP/RNBQK2R w KQkq - 2 5",
+      "lastMove": "g8f6",
+      "say": {
+        "fr": "Il reste une pièce à mettre en sécurité, la plus importante.",
+        "en": "One piece still needs safety, the most important one."
+      },
+      "question": {
+        "fr": "Quel coup choisis-tu ?",
+        "en": "Which move do you choose?"
+      },
+      "choices": ["e1g1", "e1e2", "h1g1"],
+      "answer": "e1g1",
+      "explanation": {
+        "fr": "Tu roques : le roi est à l'abri et la tour entre en jeu.",
+        "en": "You castle: the king is safe and the rook joins the game."
+      }
+    }
+  ]
+}

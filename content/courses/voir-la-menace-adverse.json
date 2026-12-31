@@ -1,0 +1,88 @@
+{
+  "order": 3,
+  "category": "tactics",
+  "free": true,
+  "minElo": 800,
+  "maxElo": 1200,
+  "minutes": 10,
+  "title": {
+    "fr": "Voir la menace adverse",
+    "en": "See the opponent's threat"
+  },
+  "steps": [
+    {
+      "fen": "rnbqkbnr/pppp1ppp/8/4p2Q/4P3/8/PPPP1PPP/RNB1KBNR b KQkq - 1 2",
+      "lastMove": "d1h5",
+      "say": {
+        "fr": "Tu joues les Noirs. La dame est sortie très tôt : demande-toi ce qu'elle attaque.",
+        "en": "You play Black. The queen came out very early: ask yourself what it attacks."
+      },
+      "question": {
+        "fr": "Quel coup défend le pion e5 ?",
+        "en": "Which move defends the e5 pawn?"
+      },
+      "choices": ["b8c6", "g7g6", "a7a6"],
+      "answer": "b8c6",
+      "explanation": {
+        "fr": "Le cavalier défend e5 et se développe. Avec g6, la dame prend e5 avec échec, puis la tour h8.",
+        "en": "The knight defends e5 and develops. After g6, the queen takes e5 with check, then the h8 rook."
+      }
+    },
+    {
+      "fen": "r1bqkb1r/pppp1ppp/2n2n2/4p1N1/2B1P3/8/PPPP1PPP/RNBQK2R b KQkq - 5 4",
+      "lastMove": "f3g5",
+      "arrow": "c4f7",
+      "say": {
+        "fr": "Le fou c4 vise f7 en diagonale. Place un pion sur sa route et la menace tombe.",
+        "en": "The bishop on c4 aims at f7 along the diagonal. Put a pawn in its way and the threat is gone."
+      },
+      "question": {
+        "fr": "Quel coup ferme la diagonale du fou ?",
+        "en": "Which move closes the bishop's diagonal?"
+      },
+      "choices": ["h7h6", "f8e7", "d7d5"],
+      "answer": "d7d5",
+      "explanation": {
+        "fr": "Le pion d5 coupe la diagonale. Avec h6, le cavalier prend f7 et attaque la dame et la tour.",
+        "en": "The d5 pawn cuts the diagonal. After h6, the knight takes f7 and attacks the queen and the rook."
+      }
+    },
+    {
+      "fen": "r1bqkbnr/pppp1ppp/2n5/4p2Q/2B1P3/8/PPPP1PPP/RNB1K1NR b KQkq - 3 3",
+      "lastMove": "f1c4",
+      "arrow": "h5f7",
+      "say": {
+        "fr": "La dame et le fou visent la même case. Si tu ne fais rien, la partie s'arrête au prochain coup.",
+        "en": "The queen and the bishop aim at the same square. If you do nothing, the game ends next move."
+      },
+      "question": {
+        "fr": "Quel coup pare le mat ?",
+        "en": "Which move stops the mate?"
+      },
+      "choices": ["d7d6", "g7g6", "g8f6"],
+      "answer": "g7g6",
+      "explanation": {
+        "fr": "Le pion g6 bloque la dame et l'attaque. Après Cf6 ou d6, Dxf7 est mat.",
+        "en": "The g6 pawn blocks the queen and attacks it. After Nf6 or d6, Qxf7 is mate."
+      }
+    },
+    {
+      "fen": "r1bqkbnr/pppp1ppp/8/4p3/2BnP3/5N2/PPPP1PPP/RNBQK2R w KQkq - 4 4",
+      "lastMove": "c6d4",
+      "say": {
+        "fr": "Tu joues les Blancs. Le pion e5 semble gratuit. Cherche d'abord ce que ferait la dame noire.",
+        "en": "You play White. The e5 pawn looks free. First look at what the black queen would do."
+      },
+      "question": {
+        "fr": "Quel coup évite le piège ?",
+        "en": "Which move avoids the trap?"
+      },
+      "choices": ["f3d4", "f3e5", "c4f7"],
+      "answer": "f3d4",
+      "explanation": {
+        "fr": "Tu échanges la pièce avancée. Après Cxe5, Dg5 attaque ton cavalier et g2.",
+        "en": "You trade off the advanced piece. After Nxe5, Qg5 attacks your knight and g2."
+      }
+    }
+  ]
+}

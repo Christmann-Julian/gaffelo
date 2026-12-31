@@ -1,0 +1,30 @@
+@layer components {
+  .verdict {
+    display: flex;
+    align-items: center;
+    gap: var(--space-3);
+  }
+
+  .verdict__badge {
+    display: grid;
+    flex: none;
+    place-items: center;
+    width: var(--touch);
+    height: var(--touch);
+    border-radius: var(--radius-full);
+    color: var(--white);
+    font-size: var(--text-l);
+  }
+
+  .verdict__badge--good {
+    background: var(--good);
+  }
+
+  .verdict__badge--bad {
+    background: var(--bad);
+  }
+
+  .verdict__title {
+    font-size: var(--text-2xl);
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "order": 2,
+  "category": "openings",
+  "free": false,
+  "minElo": 1000,
+  "maxElo": 1400,
+  "minutes": 14,
+  "title": {
+    "fr": "Défense française",
+    "en": "French Defense"
+  },
+  "steps": [
+    {
+      "fen": "rnbqkbnr/pppp1ppp/4p3/8/3PP3/8/PPP2PPP/RNBQKBNR b KQkq - 0 2",
+      "lastMove": "d2d4",
+      "say": {
+        "fr": "Tu joues les Noirs. Le coup e6 prépare une réponse directe au centre.",
+        "en": "You play Black. The move e6 prepares a direct answer in the center."
+      },
+      "question": {
+        "fr": "Quel coup conteste le centre ?",
+        "en": "Which move challenges the center?"
+      },
+      "choices": ["a7a5", "d7d5", "h7h6"],
+      "answer": "d7d5",
+      "explanation": {
+        "fr": "Avec d5, soutenu par e6, tu attaques tout de suite e4.",
+        "en": "With d5, supported by e6, you attack e4 at once."
+      }
+    },
+    {
+      "fen": "rnbqkbnr/ppp2ppp/4p3/3pP3/3P4/8/PPP2PPP/RNBQKBNR b KQkq - 0 3",
+      "lastMove": "e4e5",
+      "say": {
+        "fr": "Les Blancs ont une chaîne de pions. On l'attaque à sa base, en d4.",
+        "en": "White has a pawn chain. Attack it at its base, on d4."
+      },
+      "question": {
+        "fr": "Quel pion attaque d4 ?",
+        "en": "Which pawn attacks d4?"
+      },
+      "choices": ["c7c5", "a7a6", "h7h5"],
+      "answer": "c7c5",
+      "explanation": {
+        "fr": "Le pion c5 frappe la base de la chaîne. Si d4 tombe, e5 devient faible.",
+        "en": "The c5 pawn hits the base of the chain. If d4 falls, e5 becomes weak."
+      }
+    },
+    {
+      "fen": "rnbqkbnr/pp3ppp/4p3/2ppP3/3P4/2P5/PP3PPP/RNBQKBNR b KQkq - 0 4",
+      "lastMove": "c2c3",
+      "say": {
+        "fr": "Continue la pression sur d4 en sortant une pièce.",
+        "en": "Keep the pressure on d4 while bringing out a piece."
+      },
+      "question": {
+        "fr": "Quel coup attaque encore d4 ?",
+        "en": "Which move attacks d4 again?"
+      },
+      "choices": ["f8d6", "h7h5", "b8c6"],
+      "answer": "b8c6",
+      "explanation": {
+        "fr": "Le cavalier c6 vise d4 et e5. En d6, le fou serait pris par le pion e5.",
+        "en": "The knight on c6 aims at d4 and e5. On d6, the bishop would be taken by the e5 pawn."
+      }
+    },
+    {
+      "fen": "r1bqkbnr/pp3ppp/2n1p3/2ppP3/3P4/2P2N2/PP3PPP/RNBQKB1R b KQkq - 2 5",
+      "lastMove": "g1f3",
+      "say": {
+        "fr": "Une pièce peut attaquer d4 et b2 en même temps.",
+        "en": "One piece can attack d4 and b2 at the same time."
+      },
+      "question": {
+        "fr": "Laquelle ?",
+        "en": "Which one?"
+      },
+      "choices": ["f8d6", "d8b6", "d8g5"],
+      "answer": "d8b6",
+      "explanation": {
+        "fr": "En b6, la dame ajoute un attaquant sur d4 et regarde b2.",
+        "en": "On b6, the queen adds an attacker on d4 and looks at b2."
+      }
+    }
+  ]
+}

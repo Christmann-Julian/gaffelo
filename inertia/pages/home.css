@@ -1,0 +1,319 @@
+@layer pages {
+  .hero {
+    position: relative;
+  }
+
+  .hero__scenery {
+    position: absolute;
+    inset: 0 0 auto;
+    height: 18rem;
+  }
+
+  .hero__inner {
+    position: relative;
+    display: flex;
+    flex-direction: column-reverse;
+    padding-block: 4.5rem var(--space-5);
+  }
+
+  .hero__card {
+    position: relative;
+    display: grid;
+    gap: var(--space-4);
+    padding: var(--space-5) var(--space-4);
+    border-radius: var(--radius-l);
+    background: var(--white);
+  }
+
+  .hero__card h1 {
+    font-size: var(--text-2xl);
+  }
+
+  .hero__note {
+    font-size: var(--text-xs);
+    text-align: center;
+  }
+
+  .hero__stage {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    height: 14rem;
+  }
+
+  .hero__speech {
+    position: relative;
+    max-width: 21rem;
+    margin-bottom: var(--space-3);
+    padding: var(--space-2) var(--space-4);
+    border-radius: var(--radius-m);
+    background: var(--white);
+    font-size: var(--text-s);
+    font-weight: 600;
+  }
+
+  .hero__speech::after {
+    content: '';
+    position: absolute;
+    top: 100%;
+    left: 50%;
+    border: 0.5rem solid transparent;
+    border-top-color: var(--white);
+    border-bottom-width: 0;
+  }
+
+  .hero__trompelo {
+    flex: 1;
+    width: 100%;
+    min-height: 0;
+  }
+
+  .hero__adversary {
+    position: absolute;
+    right: 0;
+    bottom: 35%;
+    width: 4rem;
+    height: 4rem;
+  }
+
+  .hero--last .hero__scenery {
+    height: 100%;
+  }
+
+  .hero__inner--last {
+    flex-direction: column;
+    gap: var(--space-5);
+    padding-block: var(--space-6) var(--space-4);
+  }
+
+  .hero__last {
+    display: grid;
+    gap: var(--space-4);
+    justify-items: start;
+    max-width: 32rem;
+  }
+
+  .hero__trompelo--last {
+    flex: none;
+    height: 14rem;
+  }
+
+  .band {
+    padding-block: var(--space-7);
+  }
+
+  .band--night {
+    background: var(--night);
+    color: var(--white);
+  }
+
+  .band--stage {
+    background: var(--stage);
+  }
+
+  .band__inner {
+    display: grid;
+    gap: var(--space-5);
+  }
+
+  .band__inner > * {
+    min-width: 0;
+  }
+
+  .band__title {
+    max-width: 30rem;
+  }
+
+  .band__text {
+    max-width: 38rem;
+    margin-top: calc(-1 * var(--space-3));
+  }
+
+  .band__column {
+    display: grid;
+    gap: var(--space-4);
+    align-content: center;
+  }
+
+  .steps,
+  .columns {
+    display: grid;
+    gap: var(--space-4);
+  }
+
+  .steps__item {
+    border-radius: var(--radius-l);
+    background: var(--white);
+    overflow: hidden;
+  }
+
+  .steps__scene {
+    height: 10rem;
+    padding: var(--space-3) var(--space-3) 0;
+  }
+
+  .steps__scene--1 {
+    background: var(--lavender);
+  }
+
+  .steps__scene--2 {
+    background: var(--sky);
+  }
+
+  .steps__scene--3 {
+    background: var(--mint);
+  }
+
+  .steps__text {
+    display: flex;
+    gap: var(--space-3);
+    padding: var(--space-4) var(--space-4) var(--space-5);
+  }
+
+  .steps__number {
+    display: grid;
+    flex: none;
+    place-items: center;
+    width: 2rem;
+    height: 2rem;
+    border-radius: var(--radius-full);
+    background: var(--sun);
+    font-weight: 800;
+  }
+
+  .columns__action {
+    width: 100%;
+    margin-top: auto;
+    padding-top: var(--space-3);
+  }
+
+  .creatures {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: var(--space-3);
+  }
+
+  .creatures__item {
+    padding: var(--space-3) var(--space-3) var(--space-4);
+    border-radius: var(--radius-l);
+    background: var(--night-soft);
+    text-align: center;
+  }
+
+  .creatures__item:last-child {
+    grid-column: 1 / -1;
+  }
+
+  .creatures__face {
+    height: 8rem;
+    margin-bottom: var(--space-3);
+    padding: var(--space-3);
+    border-radius: var(--radius-m);
+    background: #ffd873;
+  }
+
+  .retreat {
+    align-self: center;
+    height: 7rem;
+  }
+
+  .retreat--later {
+    height: 4.5rem;
+    margin-top: 2.5rem;
+  }
+
+  .questions {
+    display: grid;
+    gap: var(--space-2);
+  }
+
+  .questions__item {
+    padding: var(--space-3) var(--space-4);
+    border-radius: var(--radius-m);
+    background: var(--white);
+  }
+
+  .questions__item summary {
+    padding-block: var(--space-1);
+    font-weight: 700;
+    cursor: pointer;
+  }
+
+  @media (width >= 40rem) {
+    .hero__card {
+      width: 30rem;
+      margin-inline: auto;
+      padding: var(--space-6);
+    }
+
+    .creatures {
+      grid-template-columns: repeat(5, 1fr);
+    }
+
+    .creatures__item:last-child {
+      grid-column: auto;
+    }
+
+    .hero__inner--last {
+      flex-direction: row;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .hero__trompelo--last {
+      width: 20rem;
+      height: 20rem;
+    }
+  }
+
+  @media (width >= 48rem) {
+    .steps,
+    .columns {
+      grid-template-columns: repeat(3, 1fr);
+    }
+
+    .band__inner--split {
+      grid-template-columns: 1fr 1fr;
+      gap: var(--space-6);
+    }
+
+    .band__inner--questions {
+      grid-template-columns: 1fr 2fr;
+    }
+  }
+
+  @media (width >= 64rem) {
+    .hero__scenery {
+      height: 100%;
+    }
+
+    .hero__inner:not(.hero__inner--last) {
+      display: grid;
+      grid-template-columns: 29rem 1fr;
+      align-items: center;
+      gap: var(--space-6);
+      min-height: min(100dvh, 52rem);
+      padding-block: 6rem var(--space-6);
+    }
+
+    .hero__card {
+      margin: 0;
+    }
+
+    .hero__stage {
+      height: min(34rem, 72dvh);
+    }
+
+    .hero__speech {
+      font-size: var(--text-m);
+    }
+
+    .hero__adversary {
+      top: 6%;
+      bottom: auto;
+      width: 9rem;
+      height: 9rem;
+    }
+  }
+}

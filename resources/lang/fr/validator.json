@@ -1,0 +1,15 @@
+{
+  "shared": {
+    "messages": {
+      "required": "Ce champ est obligatoire",
+      "email": "Cette adresse n'est pas valable",
+      "minLength": "{min} caractères au moins",
+      "maxLength": "{max} caractères au plus",
+      "sameAs": "Les deux mots de passe sont différents",
+      "notCommon": "Ce mot de passe est trop courant",
+      "accepted": "Coche cette case pour continuer",
+      "regex": "Ce format n'est pas valable",
+      "enum": "Ce choix n'est pas valable"
+    }
+  }
+}

@@ -1,0 +1,44 @@
+@layer components {
+  .gauge {
+    width: 100%;
+  }
+
+  .gauge__bar {
+    position: relative;
+    height: 0.875rem;
+    border-radius: var(--radius-full);
+    background: linear-gradient(var(--gauge-ghost) 0 0) 0 0 / var(--start) 100% no-repeat
+      var(--mist-dark);
+    overflow: hidden;
+  }
+
+  .gauge__bar::before,
+  .gauge__bar::after {
+    content: '';
+    position: absolute;
+    inset-block: 0;
+  }
+
+  .gauge__bar::before {
+    left: 0;
+    width: var(--count);
+    border-radius: 0 var(--radius-full) var(--radius-full) 0;
+    background: var(--gauge);
+    transition: width 0.6s;
+  }
+
+  .gauge__bar::after {
+    left: var(--goal);
+    width: 3px;
+    background: var(--ink);
+  }
+
+  .gauge__labels {
+    display: flex;
+    justify-content: space-between;
+    gap: var(--space-2);
+    margin-top: var(--space-1);
+    font-size: var(--text-xs);
+    font-weight: 700;
+  }
+}

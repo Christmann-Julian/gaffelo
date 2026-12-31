@@ -1,0 +1,47 @@
+@layer components {
+  .card {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: var(--space-3);
+    padding: var(--space-5) var(--space-4);
+    border-radius: var(--radius-l);
+  }
+
+  .card > form,
+  .card > ul,
+  .card > ol {
+    width: 100%;
+  }
+
+  .card--white {
+    background: var(--white);
+  }
+
+  .card--butter {
+    background: var(--butter);
+  }
+
+  .card--lavender {
+    background: var(--lavender);
+  }
+
+  .card--peach {
+    background: var(--peach);
+  }
+
+  .card--mint {
+    background: var(--mint);
+  }
+
+  .card--night {
+    background: var(--night);
+    color: var(--white);
+  }
+
+  @media (width >= 40rem) {
+    .card {
+      padding: var(--space-5);
+    }
+  }
+}

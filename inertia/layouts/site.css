@@ -1,0 +1,140 @@
+@layer components {
+  .site {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    min-height: 100dvh;
+  }
+
+  .site__notice {
+    position: fixed;
+    z-index: 20;
+    inset: auto var(--space-4) 6rem;
+    max-width: 34rem;
+    margin-inline: auto;
+  }
+
+  .site__notice .analysis-notice__card {
+    border: 2px solid var(--ink);
+  }
+
+  .site__main {
+    flex: 1;
+  }
+
+  .site__skip {
+    position: absolute;
+    z-index: 40;
+    top: -10rem;
+    left: var(--space-4);
+    padding: var(--space-3) var(--space-4);
+    border-radius: var(--radius-m);
+    background: var(--white);
+  }
+
+  .site__skip:focus {
+    top: var(--space-4);
+  }
+
+  .site--player .footer {
+    padding-bottom: 5.5rem;
+  }
+
+  .site__content {
+    position: relative;
+    display: grid;
+    gap: var(--space-4);
+    margin-top: calc(-1 * var(--space-6));
+    padding-bottom: var(--space-7);
+  }
+
+  .site__content > * {
+    min-width: 0;
+  }
+
+  .footer {
+    padding-block: var(--space-5);
+    background: var(--ink);
+    color: var(--white);
+    font-size: var(--text-s);
+  }
+
+  .footer__inner {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-3) var(--space-5);
+    align-items: center;
+  }
+
+  .footer__logo {
+    margin-right: auto;
+    font-size: var(--text-l);
+    font-weight: 800;
+  }
+
+  .footer a {
+    padding-block: var(--space-2);
+    font-weight: 600;
+  }
+
+  .banner {
+    position: relative;
+  }
+
+  .banner__scenery {
+    position: absolute;
+    inset: 0;
+    overflow: hidden;
+  }
+
+  .banner__inner {
+    position: relative;
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: var(--space-4);
+    min-height: 13rem;
+    padding-block: 5rem var(--space-6);
+  }
+
+  .banner__text {
+    align-self: center;
+  }
+
+  .banner__title {
+    overflow-wrap: anywhere;
+  }
+
+  .banner__subtitle {
+    margin-top: var(--space-1);
+    font-weight: 600;
+  }
+
+  .banner__figure {
+    flex: none;
+    align-self: flex-end;
+    width: 6.5rem;
+    height: 7rem;
+  }
+
+  @media (width >= 40rem) {
+    .banner__figure {
+      width: 11rem;
+      height: 9.5rem;
+    }
+  }
+
+  @media (width >= 64rem) {
+    .banner__inner {
+      min-height: 16rem;
+    }
+
+    .banner__figure {
+      margin-right: var(--space-6);
+    }
+
+    .site--player .footer {
+      padding-bottom: var(--space-5);
+    }
+  }
+}

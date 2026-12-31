@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="{{ i18n?.locale ?? 'fr' }}">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title data-inertia>
+      Gaffelo
+    </title>
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    @if(addresses)
+      <link rel="canonical" href="{{ addresses[i18n.locale] }}" />
+      <link rel="alternate" hreflang="fr" href="{{ addresses.fr }}" />
+      <link rel="alternate" hreflang="en" href="{{ addresses.en }}" />
+    @end
+    <meta name="theme-color" content="#FFD88C" />
+
+    {{-- Stylesheets load in any order: this line decides which one wins --}}
+    <style>@layer reset, tokens, base, components, pages;</style>
+    @viteReactRefresh()
+    @vite(['inertia/app.tsx'])
+    @inertiaHead()
+    @stack('dumper')
+  </head>
+
+  <body>
+    @inertia()
+  </body>
+
+</html>

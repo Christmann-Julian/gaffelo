@@ -1,0 +1,86 @@
+{
+  "order": 4,
+  "category": "tactics",
+  "free": false,
+  "minElo": 800,
+  "maxElo": 1200,
+  "minutes": 9,
+  "title": {
+    "fr": "Fourchettes de cavalier",
+    "en": "Knight forks"
+  },
+  "steps": [
+    {
+      "fen": "r3k2r/pp3ppp/8/1N6/8/8/PPP2PPP/R4RK1 w kq - 0 1",
+      "lastMove": null,
+      "say": {
+        "fr": "Une fourchette attaque deux pièces à la fois. Cherche une case d'où le cavalier touche le roi et une tour.",
+        "en": "A fork attacks two pieces at once. Look for a square where the knight hits the king and a rook."
+      },
+      "question": {
+        "fr": "Où joues-tu le cavalier ?",
+        "en": "Where do you play the knight?"
+      },
+      "choices": ["b5d6", "b5d4", "b5c7"],
+      "answer": "b5c7",
+      "explanation": {
+        "fr": "En c7, il fait échec et attaque la tour a8. Le roi doit bouger, la tour est perdue.",
+        "en": "On c7, it gives check and attacks the a8 rook. The king has to move, the rook is lost."
+      }
+    },
+    {
+      "fen": "2q3k1/5ppp/8/3N4/8/8/5PPP/3R2K1 w - - 0 1",
+      "lastMove": null,
+      "say": {
+        "fr": "Le roi g8 et la dame c8 sont sur la même couleur que la case qu'il te faut atteindre.",
+        "en": "The king on g8 and the queen on c8 can be hit from one single square."
+      },
+      "question": {
+        "fr": "Quel coup attaque les deux ?",
+        "en": "Which move attacks both?"
+      },
+      "choices": ["d5b6", "d5e7", "d5f6"],
+      "answer": "d5e7",
+      "explanation": {
+        "fr": "En e7, le cavalier fait échec et attaque la dame. En f6, le pion g7 le prendrait.",
+        "en": "On e7, the knight gives check and attacks the queen. On f6, the g7 pawn would take it."
+      }
+    },
+    {
+      "fen": "2r1r1k1/5ppp/8/8/4N3/7P/5PP1/R5K1 w - - 0 1",
+      "lastMove": null,
+      "say": {
+        "fr": "Deux tours séparées par une seule colonne : c'est souvent bon signe pour un cavalier.",
+        "en": "Two rooks with a single file between them: often a good sign for a knight."
+      },
+      "question": {
+        "fr": "Quelle case attaque les deux tours ?",
+        "en": "Which square attacks both rooks?"
+      },
+      "choices": ["e4d6", "e4f6", "e4c5"],
+      "answer": "e4d6",
+      "explanation": {
+        "fr": "Depuis d6, le cavalier attaque c8 et e8. Une seule tour peut partir.",
+        "en": "From d6, the knight attacks c8 and e8. Only one rook can leave."
+      }
+    },
+    {
+      "fen": "r1bqk1nr/pppp1ppp/2n5/2b1p3/4P3/2N2N2/PPPP1PPP/R1BQKB1R w KQkq - 4 4",
+      "lastMove": "f8c5",
+      "say": {
+        "fr": "Une fourchette peut aussi venir d'un pion. Ici, d4 attaquerait un fou et un cavalier.",
+        "en": "A fork can also come from a pawn. Here, d4 would attack a bishop and a knight."
+      },
+      "question": {
+        "fr": "Quel coup prépare cette fourchette ?",
+        "en": "Which move prepares this fork?"
+      },
+      "choices": ["h2h3", "a2a3", "f3e5"],
+      "answer": "f3e5",
+      "explanation": {
+        "fr": "Après Cxe5 Cxe5, le pion d4 attaque le fou et le cavalier. Tu récupères la pièce.",
+        "en": "After Nxe5 Nxe5, the d4 pawn attacks the bishop and the knight. You win the piece back."
+      }
+    }
+  ]
+}

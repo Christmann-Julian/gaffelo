@@ -1,0 +1,21 @@
+@layer components {
+  .locale-switch {
+    display: inline-flex;
+    padding: var(--space-1);
+    border-radius: var(--radius-m);
+    background: var(--white);
+  }
+
+  .locale-switch__option {
+    min-width: 2.375rem;
+    min-height: 2.25rem;
+    border-radius: var(--radius-s);
+    font-size: var(--text-xs);
+    font-weight: 700;
+  }
+
+  .locale-switch__option[aria-pressed='true'] {
+    background: var(--violet);
+    color: var(--white);
+  }
+}

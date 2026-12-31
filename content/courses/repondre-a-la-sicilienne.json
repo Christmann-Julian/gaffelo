@@ -1,0 +1,86 @@
+{
+  "order": 1,
+  "category": "openings",
+  "free": false,
+  "minElo": 1000,
+  "maxElo": 1400,
+  "minutes": 15,
+  "title": {
+    "fr": "Répondre à la Sicilienne",
+    "en": "Facing the Sicilian"
+  },
+  "steps": [
+    {
+      "fen": "rnbqkbnr/pp1ppppp/8/2p5/4P3/8/PPPP1PPP/RNBQKBNR w KQkq - 0 2",
+      "lastMove": "c7c5",
+      "say": {
+        "fr": "Les Noirs surveillent d4 avec un pion de côté. Développe une pièce qui soutient cette même case.",
+        "en": "Black watches d4 with a side pawn. Develop a piece that supports that same square."
+      },
+      "question": {
+        "fr": "Quel coup développe et prépare d4 ?",
+        "en": "Which move develops and prepares d4?"
+      },
+      "choices": ["d1h5", "f2f3", "g1f3"],
+      "answer": "g1f3",
+      "explanation": {
+        "fr": "Le cavalier f3 soutient d4 et rapproche le roque.",
+        "en": "The knight on f3 supports d4 and brings castling closer."
+      }
+    },
+    {
+      "fen": "rnbqkbnr/pp2pppp/3p4/2p5/4P3/5N2/PPPP1PPP/RNBQKB1R w KQkq - 0 3",
+      "lastMove": "d7d6",
+      "say": {
+        "fr": "Le moment est venu d'ouvrir le centre, tant que tu es en avance de développement.",
+        "en": "Time to open the center, while you are ahead in development."
+      },
+      "question": {
+        "fr": "Quel coup ouvre le centre ?",
+        "en": "Which move opens the center?"
+      },
+      "choices": ["h2h3", "d2d4", "a2a3"],
+      "answer": "d2d4",
+      "explanation": {
+        "fr": "Avec d4, tu ouvres des lignes pour tes fous et ta dame.",
+        "en": "With d4, you open lines for your bishops and your queen."
+      }
+    },
+    {
+      "fen": "rnbqkbnr/pp2pppp/3p4/8/3pP3/5N2/PPP2PPP/RNBQKB1R w KQkq - 0 4",
+      "lastMove": "c5d4",
+      "say": {
+        "fr": "Les Noirs ont pris en d4. Reprends avec la pièce qui sera la mieux placée au centre.",
+        "en": "Black took on d4. Take back with the piece that will stand best in the center."
+      },
+      "question": {
+        "fr": "Comment reprends-tu ?",
+        "en": "How do you take back?"
+      },
+      "choices": ["f3d4", "h2h3", "a2a4"],
+      "answer": "f3d4",
+      "explanation": {
+        "fr": "Le cavalier est bien placé en d4, et les Noirs n'ont plus de pion c.",
+        "en": "The knight stands well on d4, and Black has no c-pawn left."
+      }
+    },
+    {
+      "fen": "rnbqkb1r/pp2pppp/3p1n2/8/3NP3/8/PPP2PPP/RNBQKB1R w KQkq - 1 5",
+      "lastMove": "g8f6",
+      "say": {
+        "fr": "Le cavalier f6 attaque ton pion e4. Défends-le en sortant une pièce.",
+        "en": "The knight on f6 attacks your e4 pawn. Defend it while bringing out a piece."
+      },
+      "question": {
+        "fr": "Quel coup défend e4 et développe ?",
+        "en": "Which move defends e4 and develops?"
+      },
+      "choices": ["f1e2", "a2a3", "b1c3"],
+      "answer": "b1c3",
+      "explanation": {
+        "fr": "Le cavalier c3 défend e4 et contrôle d5. Be2 laisserait le pion en prise.",
+        "en": "The knight on c3 defends e4 and controls d5. Be2 would leave the pawn hanging."
+      }
+    }
+  ]
+}

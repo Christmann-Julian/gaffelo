@@ -1,0 +1,127 @@
+@layer components {
+  .scene {
+    position: relative;
+    min-height: 100dvh;
+  }
+
+  .scene__scenery {
+    position: absolute;
+    inset: 0 0 auto;
+    height: 21rem;
+  }
+
+  .scene__inner {
+    position: relative;
+    padding-block: 4.5rem var(--space-6);
+  }
+
+  .scene--nav .scene__inner {
+    padding-bottom: 6rem;
+  }
+
+  .scene__stage {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-end;
+    height: 14rem;
+  }
+
+  .scene__trompelo {
+    flex: 1;
+    width: 100%;
+    min-height: 0;
+  }
+
+  .scene__speech {
+    position: relative;
+    max-width: 21rem;
+    margin-bottom: var(--space-3);
+    padding: var(--space-2) var(--space-4);
+    border-radius: var(--radius-m);
+    background: var(--white);
+    font-size: var(--text-s);
+    font-weight: 600;
+  }
+
+  .scene__speech::after {
+    content: '';
+    position: absolute;
+    top: 100%;
+    left: 50%;
+    border: 0.5rem solid transparent;
+    border-top-color: var(--white);
+    border-bottom-width: 0;
+  }
+
+  .scene__extra {
+    position: absolute;
+    right: 0;
+    bottom: 0;
+    width: 5rem;
+    height: 5rem;
+  }
+
+  .scene__card {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: var(--space-4);
+    padding: var(--space-5) var(--space-4);
+    border-radius: var(--radius-l);
+    background: var(--white);
+  }
+
+  .scene__card h1 {
+    font-size: var(--text-2xl);
+  }
+
+  .form {
+    display: grid;
+    gap: var(--space-4);
+    width: 100%;
+  }
+
+  @media (width >= 40rem) {
+    .scene__card {
+      max-width: 30rem;
+      margin-inline: auto;
+      padding: var(--space-6);
+    }
+  }
+
+  @media (width >= 64rem) {
+    .scene__scenery {
+      height: 100%;
+    }
+
+    .scene__inner,
+    .scene--nav .scene__inner {
+      display: grid;
+      grid-template-columns: 1fr 29rem;
+      align-items: center;
+      gap: var(--space-7);
+      min-height: 100dvh;
+      padding-block: 6rem var(--space-7);
+    }
+
+    .scene__stage {
+      height: min(34rem, 70dvh);
+    }
+
+    .scene__speech {
+      font-size: var(--text-m);
+    }
+
+    .scene__extra {
+      width: 8rem;
+      height: 8rem;
+    }
+
+    .scene__card {
+      width: 100%;
+    }
+  }
+}

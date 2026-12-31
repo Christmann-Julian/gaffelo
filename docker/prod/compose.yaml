@@ -1,0 +1,80 @@
+name: gaffelo-prod
+
+x-web: &web
+  image: ${REGISTRY:?}/gaffelo-web:${VERSION:?}
+  environment:
+    TZ: UTC
+    LOG_LEVEL: info
+    SESSION_DRIVER: database
+    APP_KEY: ${APP_KEY:?}
+    APP_URL: https://${DOMAIN:?}
+    DB_HOST: db
+    DB_PORT: 5432
+    DB_USER: gaffelo
+    DB_PASSWORD: ${DB_PASSWORD:?}
+    DB_DATABASE: gaffelo
+    QUEUE_DRIVER: database
+    LIMITER_STORE: database
+    STOCKFISH_PATH: /usr/games/stockfish
+    ENGINE_PROCESSES: ${ENGINE_PROCESSES:-3}
+    ENGINE_NODES: 100000
+    PLATFORM_CONTACT: ${PLATFORM_CONTACT:?}
+    MAIL_FROM_ADDRESS: ${MAIL_FROM_ADDRESS:?}
+    SMTP_HOST: ${SMTP_HOST:?}
+    SMTP_PORT: ${SMTP_PORT:?}
+    SMTP_USERNAME: ${SMTP_USERNAME:-}
+    SMTP_PASSWORD: ${SMTP_PASSWORD:-}
+    STRIPE_SECRET_KEY: ${STRIPE_SECRET_KEY:-}
+    STRIPE_WEBHOOK_SECRET: ${STRIPE_WEBHOOK_SECRET:-}
+    STRIPE_PRICE_ID: ${STRIPE_PRICE_ID:-}
+  init: true
+
+services:
+  caddy:
+    image: caddy:2
+    environment:
+      DOMAIN: ${DOMAIN:?}
+    ports: ['80:80', '443:443']
+    volumes:
+      - ./Caddyfile:/etc/caddy/Caddyfile:ro
+      - caddy:/data
+    depends_on: [web]
+    restart: unless-stopped
+
+  web:
+    <<: *web
+    depends_on:
+      migrate: { condition: service_completed_successfully }
+    restart: unless-stopped
+
+  worker:
+    <<: *web
+    image: ${REGISTRY:?}/gaffelo-worker:${VERSION:?}
+    depends_on:
+      migrate: { condition: service_completed_successfully }
+    cpus: ${ENGINE_PROCESSES:-3}
+    stop_grace_period: 2m
+    restart: unless-stopped
+
+  migrate:
+    <<: *web
+    command: node ace migration:run --force
+    depends_on:
+      db: { condition: service_healthy }
+
+  db:
+    image: postgres:18.7
+    environment:
+      POSTGRES_USER: gaffelo
+      POSTGRES_PASSWORD: ${DB_PASSWORD:?}
+      POSTGRES_DB: gaffelo
+    volumes: ['db:/var/lib/postgresql']
+    healthcheck:
+      test: ['CMD-SHELL', 'pg_isready -h 127.0.0.1 -U gaffelo']
+      interval: 5s
+      retries: 10
+    restart: unless-stopped
+
+volumes:
+  db:
+  caddy:

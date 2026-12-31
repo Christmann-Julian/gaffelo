@@ -1,0 +1,86 @@
+{
+  "order": 7,
+  "category": "strategy",
+  "free": false,
+  "minElo": 1200,
+  "maxElo": 1600,
+  "minutes": 13,
+  "title": {
+    "fr": "Bon et mauvais fou",
+    "en": "Good and bad bishop"
+  },
+  "steps": [
+    {
+      "fen": "rnbqkb1r/ppp1pppp/5n2/3p4/8/5NP1/PPPPPP1P/RNBQKB1R w KQkq - 1 3",
+      "lastMove": "g8f6",
+      "say": {
+        "fr": "Un bon fou a une longue diagonale devant lui.",
+        "en": "A good bishop has a long diagonal in front of it."
+      },
+      "question": {
+        "fr": "Où va ton fou ?",
+        "en": "Where does your bishop go?"
+      },
+      "choices": ["f1h3", "h2h4", "f1g2"],
+      "answer": "f1g2",
+      "explanation": {
+        "fr": "En g2, il agit sur toute la grande diagonale et protège ton futur roque.",
+        "en": "On g2, it works along the whole long diagonal and protects your future castled king."
+      }
+    },
+    {
+      "fen": "rnbqkb1r/pp2pppp/2p2n2/3p4/2PP4/4PN2/PP3PPP/RNBQKB1R b KQkq - 0 4",
+      "lastMove": "e2e3",
+      "say": {
+        "fr": "Tu joues les Noirs. Après e6, ton fou c8 serait enfermé derrière ses pions.",
+        "en": "You play Black. After e6, your c8 bishop would be locked behind its own pawns."
+      },
+      "question": {
+        "fr": "Quel coup sort le fou à temps ?",
+        "en": "Which move brings the bishop out in time?"
+      },
+      "choices": ["a7a5", "c8f5", "h7h6"],
+      "answer": "c8f5",
+      "explanation": {
+        "fr": "Le fou sort d'abord, puis tu peux jouer e6 sans l'enfermer.",
+        "en": "The bishop comes out first, then you can play e6 without locking it in."
+      }
+    },
+    {
+      "fen": "rnb1kbnr/pp3ppp/1q2p3/2ppP3/3P4/2P2N2/PP3PPP/RNBQKB1R b KQkq - 2 5",
+      "lastMove": "g1f3",
+      "say": {
+        "fr": "Tes pions sont sur cases blanches : ton fou c8 est le mauvais fou. L'idée est de l'échanger.",
+        "en": "Your pawns are on light squares: your c8 bishop is the bad one. The idea is to trade it."
+      },
+      "question": {
+        "fr": "Quel coup prépare Fb5 ?",
+        "en": "Which move prepares Bb5?"
+      },
+      "choices": ["c8d7", "h7h6", "a7a5"],
+      "answer": "c8d7",
+      "explanation": {
+        "fr": "Depuis d7, le fou ira en b5 pour s'échanger contre le bon fou blanc.",
+        "en": "From d7, the bishop heads to b5 to be traded for White's good bishop."
+      }
+    },
+    {
+      "fen": "rnbqk1nr/ppp1bppp/3p4/4p3/2B1P3/5N2/PPPP1PPP/RNBQK2R w KQkq - 2 4",
+      "lastMove": "f8e7",
+      "say": {
+        "fr": "Le fou e7 est enfermé derrière d6, le tien est actif. Ouvre le jeu.",
+        "en": "The e7 bishop is stuck behind d6, yours is active. Open the game."
+      },
+      "question": {
+        "fr": "Quel coup ouvre le centre ?",
+        "en": "Which move opens the center?"
+      },
+      "choices": ["a2a3", "h2h3", "d2d4"],
+      "answer": "d2d4",
+      "explanation": {
+        "fr": "Le camp qui a les pièces les plus actives profite d'un centre ouvert.",
+        "en": "The side with the more active pieces benefits from an open center."
+      }
+    }
+  ]
+}

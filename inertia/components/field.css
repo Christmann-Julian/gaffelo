@@ -1,0 +1,80 @@
+@layer components {
+  .field {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-1);
+    width: 100%;
+  }
+
+  .field__label {
+    font-size: var(--text-s);
+    font-weight: 700;
+  }
+
+  .field__box {
+    display: flex;
+    align-items: center;
+    border: 2px solid var(--hill);
+    border-radius: var(--radius-m);
+    background: var(--white);
+  }
+
+  .field__box:focus-within {
+    outline: 3px solid var(--violet);
+    outline-offset: 1px;
+  }
+
+  .field__box--error {
+    border-color: var(--bad);
+  }
+
+  .field__input {
+    flex: 1;
+    width: 100%;
+    min-width: 0;
+    min-height: 3rem;
+    padding: var(--space-2) var(--space-4);
+    border: 0;
+    outline: 0;
+    background: none;
+  }
+
+  .field__input::placeholder {
+    color: var(--ink-soft);
+    opacity: 0.8;
+  }
+
+  .field__toggle {
+    min-height: 2.25rem;
+    margin-right: var(--space-2);
+    padding-inline: var(--space-3);
+    border-radius: var(--radius-s);
+    background: var(--mist);
+    font-size: var(--text-xs);
+    font-weight: 700;
+  }
+
+  .field__note {
+    font-size: var(--text-xs);
+  }
+
+  .field__error {
+    color: var(--bad);
+    font-size: var(--text-s);
+    font-weight: 700;
+  }
+
+  .checkbox {
+    display: flex;
+    gap: var(--space-3);
+    font-size: var(--text-s);
+    cursor: pointer;
+  }
+
+  .checkbox__input {
+    flex: none;
+    width: 1.25rem;
+    height: 1.25rem;
+    accent-color: var(--ink);
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "verify_email": {
+    "subject": "Vérifie ton e-mail",
+    "title": "Vérifie ton e-mail",
+    "body": "Clique sur le bouton pour activer ton compte Gaffelo. Je t'attends !",
+    "button": "Vérifier mon e-mail",
+    "footer": "Tu n'as pas créé de compte ? Ignore ce message."
+  },
+  "reset_password": {
+    "subject": "Choisis un nouveau mot de passe",
+    "title": "Ça arrive, même aux éléphants",
+    "body": "Clique sur le bouton pour choisir un nouveau mot de passe. Le lien reste valable 1 heure.",
+    "button": "Choisir un mot de passe",
+    "footer": "Tu n'as rien demandé ? Ignore ce message, ton mot de passe ne change pas."
+  },
+  "already_registered": {
+    "subject": "Tu as déjà un compte",
+    "title": "Tu as déjà un compte",
+    "body": "Quelqu'un a voulu créer un compte avec ton adresse. Si c'est toi, connecte-toi. Tu peux aussi choisir un nouveau mot de passe.",
+    "button": "Se connecter",
+    "footer": "Ce n'était pas toi ? Ignore ce message, rien n'a changé."
+  },
+  "weekly_digest": {
+    "subject": "Ta semaine sur Gaffelo",
+    "title": "Ta semaine sur Gaffelo",
+    "body": "Séances terminées cette semaine : {sessions}. {adversary} apparaît dans {count, plural, one {# partie} other {# parties}} sur {total}.",
+    "button": "Voir la suite du chemin",
+    "footer": "Pour ne plus recevoir ce résumé, décoche « E-mail de la semaine » dans ton compte."
+  }
+}

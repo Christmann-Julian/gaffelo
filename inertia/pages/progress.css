@@ -1,0 +1,132 @@
+@layer pages {
+  .progress__title {
+    font-size: var(--text-xl);
+  }
+
+  .progress__columns {
+    display: grid;
+    gap: var(--space-4);
+  }
+
+  .opponents {
+    display: grid;
+    gap: var(--space-3);
+  }
+
+  .opponents__item {
+    display: flex;
+    gap: var(--space-4);
+    padding: var(--space-4);
+    border-radius: var(--radius-l);
+    background: var(--white);
+  }
+
+  .opponents__item--current {
+    background: var(--butter);
+  }
+
+  .opponents__face {
+    flex: none;
+    width: 4.5rem;
+    height: 4.5rem;
+    padding: var(--space-1);
+    border-radius: var(--radius-m);
+    background: var(--lavender);
+  }
+
+  .opponents__item--current .opponents__face {
+    background: var(--sky);
+  }
+
+  .opponents__body {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    gap: var(--space-2);
+    min-width: 0;
+  }
+
+  .opponents__body > :last-child {
+    margin-top: auto;
+  }
+
+  .opponents__head {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--space-1);
+  }
+
+  .opponents__state {
+    display: flex;
+    align-items: center;
+    gap: var(--space-2);
+    min-height: var(--touch);
+  }
+
+  .milestones {
+    display: grid;
+    gap: var(--space-2);
+  }
+
+  .milestones__item {
+    display: flex;
+    align-items: center;
+    gap: var(--space-4);
+    padding: var(--space-3) var(--space-4);
+    border-radius: var(--radius-m);
+    background: var(--mist);
+    text-decoration: none;
+  }
+
+  .milestones__text {
+    flex: 1;
+  }
+
+  .milestones__badge {
+    display: grid;
+    flex: none;
+    place-items: center;
+    width: 2.5rem;
+    height: 2.5rem;
+    border-radius: var(--radius-full);
+    background: var(--mist-dark);
+    font-weight: 800;
+  }
+
+  .milestones__badge--done {
+    background: var(--mint);
+    color: var(--good);
+  }
+
+  .milestones__badge--trophy {
+    background: var(--sun);
+  }
+
+  @media (width >= 48rem) {
+    .progress__columns {
+      grid-template-columns: 1fr 1fr;
+    }
+
+    .opponents {
+      grid-template-columns: 1fr 1fr;
+    }
+  }
+
+  @media (width >= 64rem) {
+    .opponents {
+      grid-template-columns: repeat(5, 1fr);
+    }
+
+    .opponents__item {
+      flex-direction: column;
+    }
+
+    .opponents__face {
+      width: 100%;
+      height: 7rem;
+      padding: var(--space-3);
+    }
+  }
+}

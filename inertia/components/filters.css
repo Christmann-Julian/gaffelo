@@ -1,0 +1,22 @@
+@layer components {
+  .filters {
+    display: inline-flex;
+    flex-wrap: wrap;
+    padding: var(--space-1);
+    border-radius: var(--radius-m);
+    background: var(--mist);
+  }
+
+  .filters__option {
+    min-height: 2.5rem;
+    padding-inline: var(--space-4);
+    border-radius: var(--radius-s);
+    font-size: var(--text-s);
+    font-weight: 700;
+  }
+
+  .filters__option[aria-pressed='true'] {
+    background: var(--violet);
+    color: var(--white);
+  }
+}

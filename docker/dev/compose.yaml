@@ -1,0 +1,77 @@
+name: gaffelo
+
+services:
+  app:
+    build: .
+    init: true
+    environment:
+      CHOKIDAR_USEPOLLING: 'true'
+      CHOKIDAR_INTERVAL: '500'
+      VITE_HMR_PORT: '24678'
+    ports: ['127.0.0.1:3333:3333', '127.0.0.1:24678:24678']
+    volumes:
+      - ../..:/app
+      - node_modules:/app/node_modules
+    depends_on:
+      db: { condition: service_healthy }
+    healthcheck:
+      test:
+        [
+          'CMD',
+          'node',
+          '-e',
+          "fetch('http://127.0.0.1:3333/').then((r) => process.exit(r.ok ? 0 : 1), () => process.exit(1))",
+        ]
+      interval: 5s
+      start_period: 3m
+
+  worker:
+    build: .
+    init: true
+    command: node ace queue:work --hmr --queue=mail,interactive,background,default
+    environment:
+      CHOKIDAR_USEPOLLING: 'true'
+      CHOKIDAR_INTERVAL: '1000'
+    volumes:
+      - ../..:/app
+      - node_modules:/app/node_modules
+    depends_on:
+      app: { condition: service_healthy }
+    restart: on-failure
+
+  db:
+    image: postgres:18.7
+    environment:
+      POSTGRES_USER: gaffelo
+      POSTGRES_PASSWORD: gaffelo
+      POSTGRES_DB: gaffelo
+    ports: ['127.0.0.1:5432:5432']
+    volumes:
+      - db:/var/lib/postgresql
+      - ./init.sql:/docker-entrypoint-initdb.d/init.sql:ro
+    healthcheck:
+      test: ['CMD-SHELL', 'pg_isready -h 127.0.0.1 -U gaffelo -d gaffelo_test']
+      interval: 2s
+      retries: 30
+
+  mailpit:
+    image: axllent/mailpit:v1.35.1
+    ports: ['127.0.0.1:8025:8025']
+
+  adminer:
+    image: adminer:5.5.1
+    environment:
+      ADMINER_DEFAULT_SERVER: db
+    ports: ['127.0.0.1:8080:8080']
+    depends_on:
+      db: { condition: service_healthy }
+
+  editor:
+    build: .
+    profiles: [editor]
+    volumes: ['../..:/app']
+    entrypoint: npm install --no-save --ignore-scripts --no-audit --no-fund
+
+volumes:
+  db:
+  node_modules:

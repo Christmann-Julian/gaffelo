@@ -1,0 +1,86 @@
+{
+  "order": 11,
+  "category": "endgames",
+  "free": false,
+  "minElo": 800,
+  "maxElo": 1200,
+  "minutes": 7,
+  "title": {
+    "fr": "La règle du carré",
+    "en": "The rule of the square"
+  },
+  "steps": [
+    {
+      "fen": "8/8/4k3/P7/8/8/8/K7 w - - 0 1",
+      "lastMove": null,
+      "say": {
+        "fr": "Dessine un carré du pion à sa case de promotion. Si le roi adverse est dehors, il arrive trop tard.",
+        "en": "Draw a square from the pawn to its promotion square. If the enemy king is outside, it comes too late."
+      },
+      "question": {
+        "fr": "Que joues-tu ?",
+        "en": "What do you play?"
+      },
+      "choices": ["a1a2", "a5a6", "a1b2"],
+      "answer": "a5a6",
+      "explanation": {
+        "fr": "Le roi noir est hors du carré : le pion court et devient dame.",
+        "en": "The black king is outside the square: the pawn runs and becomes a queen."
+      }
+    },
+    {
+      "fen": "8/8/8/4k3/P7/8/8/K7 b - - 0 1",
+      "lastMove": null,
+      "say": {
+        "fr": "Tu joues les Noirs. Reste dans le carré du pion, vers sa case de promotion.",
+        "en": "You play Black. Stay in the pawn's square, toward its promotion square."
+      },
+      "question": {
+        "fr": "Quel coup rattrape le pion ?",
+        "en": "Which move catches the pawn?"
+      },
+      "choices": ["e5d6", "e5f5", "e5f4"],
+      "answer": "e5d6",
+      "explanation": {
+        "fr": "Avance en diagonale : le roi se rapproche de a8 et de la colonne en même temps.",
+        "en": "Move diagonally: the king gets closer to a8 and to the file at the same time."
+      }
+    },
+    {
+      "fen": "7k/8/8/p7/8/8/8/5K2 w - - 0 1",
+      "lastMove": null,
+      "say": {
+        "fr": "Cette fois, c'est toi qui poursuis le pion.",
+        "en": "This time, you are chasing the pawn."
+      },
+      "question": {
+        "fr": "Quel coup entre dans le carré ?",
+        "en": "Which move enters the square?"
+      },
+      "choices": ["f1f2", "f1g2", "f1e2"],
+      "answer": "f1e2",
+      "explanation": {
+        "fr": "Le carré va de a5 à e1. En e2, ton roi est dedans, en f2 il est dehors.",
+        "en": "The square goes from a5 to e1. On e2 your king is inside, on f2 it is outside."
+      }
+    },
+    {
+      "fen": "8/8/8/8/1P4k1/8/8/7K w - - 0 1",
+      "lastMove": null,
+      "say": {
+        "fr": "Le roi noir est juste à l'entrée du carré. Un seul coup compte.",
+        "en": "The black king is right at the edge of the square. Only one move matters."
+      },
+      "question": {
+        "fr": "Que joues-tu ?",
+        "en": "What do you play?"
+      },
+      "choices": ["h1g1", "b4b5", "h1g2"],
+      "answer": "b4b5",
+      "explanation": {
+        "fr": "En avançant, le pion réduit le carré et le roi noir reste dehors.",
+        "en": "By moving forward, the pawn shrinks the square and the black king stays outside."
+      }
+    }
+  ]
+}

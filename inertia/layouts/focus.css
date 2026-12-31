@@ -1,0 +1,141 @@
+@layer components {
+  .focus {
+    display: flex;
+    flex-direction: column;
+    min-height: 100dvh;
+    background: var(--stage);
+  }
+
+  .focus--night {
+    background: var(--night);
+  }
+
+  .focus__bar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--space-4);
+    width: 100%;
+    max-width: 76rem;
+    margin-inline: auto;
+    padding: var(--space-3) var(--space-3);
+  }
+
+  .focus__quit {
+    display: grid;
+    place-items: center;
+    min-height: var(--touch);
+    padding-inline: var(--space-4);
+    border-radius: var(--radius-m);
+    background: var(--white);
+    font-size: var(--text-s);
+    font-weight: 700;
+    text-decoration: none;
+  }
+
+  .focus__title {
+    font-size: var(--text-l);
+  }
+
+  .focus__label {
+    display: none;
+    margin-left: auto;
+    font-size: var(--text-s);
+    font-weight: 600;
+  }
+
+  .focus__label--short {
+    display: block;
+    margin-left: 0;
+  }
+
+  .focus--night .focus__title {
+    color: var(--white);
+  }
+
+  .focus--night .focus__label {
+    color: var(--sky);
+    font-weight: 700;
+  }
+
+  .focus__inner {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+  }
+
+  .focus__board {
+    display: flex;
+    gap: var(--space-2);
+    width: min(100%, 72dvh);
+    margin-inline: auto;
+    padding-inline: var(--space-2);
+  }
+
+  .focus__panel {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: var(--space-4);
+    margin-top: var(--space-3);
+    padding: var(--space-5) var(--space-4);
+    border-radius: var(--radius-l) var(--radius-l) 0 0;
+    background: var(--white);
+  }
+
+  .focus__panel h1 {
+    font-size: var(--text-2xl);
+  }
+
+  .focus__actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-2);
+    width: 100%;
+    margin-top: auto;
+  }
+
+  .focus__actions > * {
+    flex: 1;
+  }
+
+  @media (width >= 64rem) {
+    .focus__bar {
+      padding: var(--space-4) var(--space-6);
+    }
+
+    .focus__label {
+      display: block;
+    }
+
+    .focus__inner {
+      flex: none;
+      flex-direction: row;
+      align-items: stretch;
+      gap: var(--space-5);
+      width: 100%;
+      max-width: 76rem;
+      margin-inline: auto;
+      padding: 0 var(--space-6) var(--space-6);
+    }
+
+    .focus__board {
+      flex: none;
+      align-self: flex-start;
+      width: min(54%, calc(100dvh - 7rem));
+      margin: 0;
+      padding: 0;
+    }
+
+    .focus__panel {
+      margin-top: 0;
+      padding: var(--space-6);
+      border-radius: var(--radius-l);
+    }
+
+    .focus__actions > * {
+      flex: none;
+    }
+  }
+}

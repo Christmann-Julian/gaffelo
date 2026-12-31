@@ -1,0 +1,65 @@
+@layer pages {
+  .today {
+    position: relative;
+  }
+
+  .today__overlay {
+    position: relative;
+    margin-top: calc(-1 * var(--space-6));
+  }
+
+  .today__card {
+    display: grid;
+    gap: var(--space-3);
+    padding: var(--space-5) var(--space-4);
+    border-radius: var(--radius-l);
+    background: var(--white);
+  }
+
+  .today__card h1 {
+    font-size: var(--text-2xl);
+  }
+
+  .today__links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0 var(--space-5);
+  }
+
+  .today__detours {
+    padding-block: var(--space-6) var(--space-7);
+  }
+
+  .today__heading {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: var(--space-1) var(--space-4);
+    margin-bottom: var(--space-4);
+  }
+
+  .today__grid {
+    display: grid;
+    gap: var(--space-4);
+  }
+
+  @media (width >= 40rem) {
+    .today__grid {
+      grid-template-columns: repeat(3, 1fr);
+    }
+  }
+
+  @media (width >= 64rem) {
+    .today__overlay {
+      position: absolute;
+      inset: 5.5rem 0 auto;
+      margin-top: 0;
+    }
+
+    .today__card {
+      width: 24rem;
+      padding: var(--space-5);
+    }
+  }
+}

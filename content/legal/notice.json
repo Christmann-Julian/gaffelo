@@ -1,0 +1,73 @@
+{
+  "updated": "2026-12-30",
+  "fr": {
+    "intro": "Cette page dit qui fait Gaffelo et avec quoi.",
+    "sections": [
+      {
+        "title": "Éditeur",
+        "text": [
+          "Gaffelo est conçu et édité par l'équipe Gaffelo, qui est aussi responsable de la publication.",
+          "Pour nous écrire : contact@gaffelo.com."
+        ]
+      },
+      {
+        "title": "Hébergement",
+        "text": ["Le site et ses données sont hébergés dans l'Union européenne."]
+      },
+      {
+        "title": "Logiciels et contenus utilisés",
+        "text": [
+          "Les parties sont analysées par Stockfish, un moteur d'échecs libre sous licence GPL. Il est utilisé comme un programme séparé, sans modification.",
+          "Les puzzles viennent de la base publique de Lichess, sous licence CC0. La police Baloo 2 est sous licence SIL Open Font."
+        ]
+      },
+      {
+        "title": "Lichess et Chess.com",
+        "text": [
+          "Gaffelo lit les parties publiques de ces deux sites. Il n'est ni affilié à Lichess ou Chess.com, ni approuvé par eux. Leurs noms appartiennent à leurs propriétaires."
+        ]
+      },
+      {
+        "title": "Propriété intellectuelle",
+        "text": [
+          "Le nom Gaffelo, Trompelo, les adversaires, les dessins et les cours appartiennent aux auteurs du site. Tes parties, elles, restent les tiennes."
+        ]
+      }
+    ]
+  },
+  "en": {
+    "intro": "This page says who makes Gaffelo, and with what.",
+    "sections": [
+      {
+        "title": "Publisher",
+        "text": [
+          "Gaffelo is designed and published by the Gaffelo team, which is also responsible for its content.",
+          "To write to us: contact@gaffelo.com."
+        ]
+      },
+      {
+        "title": "Hosting",
+        "text": ["The site and its data are hosted in the European Union."]
+      },
+      {
+        "title": "Software and content used",
+        "text": [
+          "Games are analysed by Stockfish, a free chess engine under the GPL licence. It is used as a separate program, without changes.",
+          "The puzzles come from the public Lichess database, under the CC0 licence. The Baloo 2 typeface is under the SIL Open Font licence."
+        ]
+      },
+      {
+        "title": "Lichess and Chess.com",
+        "text": [
+          "Gaffelo reads public games from these two sites. It is neither affiliated with nor endorsed by Lichess or Chess.com. Their names belong to their owners."
+        ]
+      },
+      {
+        "title": "Intellectual property",
+        "text": [
+          "The Gaffelo name, Trompelo, the adversaries, the drawings and the courses belong to the authors of the site. Your games remain yours."
+        ]
+      }
+    ]
+  }
+}

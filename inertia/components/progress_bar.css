@@ -1,0 +1,26 @@
+@layer components {
+  .progress-bar {
+    width: 100%;
+    height: 0.75rem;
+    border-radius: var(--radius-full);
+    background: var(--mist-dark);
+    overflow: hidden;
+  }
+
+  .progress-bar::before {
+    content: '';
+    display: block;
+    width: var(--value);
+    height: 100%;
+    background: var(--violet);
+    transition: width 0.4s;
+  }
+
+  .progress-bar--sun {
+    background: var(--violet);
+  }
+
+  .progress-bar--sun::before {
+    background: var(--sun);
+  }
+}

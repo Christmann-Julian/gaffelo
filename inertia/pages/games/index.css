@@ -1,0 +1,124 @@
+@layer pages {
+  .games__tools {
+    display: grid;
+    gap: var(--space-3);
+    width: 100%;
+  }
+
+  .games__actions {
+    display: flex;
+    flex-direction: column-reverse;
+    gap: var(--space-2);
+  }
+
+  .games__pgn {
+    width: 100%;
+    padding: var(--space-3) var(--space-4);
+    border: 2px solid var(--hill);
+    border-radius: var(--radius-m);
+  }
+
+  .games {
+    display: grid;
+    gap: var(--space-2);
+  }
+
+  .games__head {
+    display: none;
+  }
+
+  .games__row {
+    display: grid;
+    grid-template: 'name name result' 'color details errors' / auto 1fr auto;
+    gap: var(--space-1) var(--space-3);
+    align-items: center;
+    padding: var(--space-3) var(--space-4);
+    border-radius: var(--radius-m);
+    background: var(--mist);
+    font-size: var(--text-s);
+    text-decoration: none;
+  }
+
+  a.games__row:hover {
+    background: var(--mist-dark);
+  }
+
+  .games__name {
+    grid-area: name;
+    min-width: 0;
+    overflow-wrap: anywhere;
+  }
+
+  .games__color {
+    display: flex;
+    grid-area: color;
+    align-items: center;
+    gap: var(--space-2);
+  }
+
+  .games__color::before {
+    content: '';
+    width: 0.875em;
+    height: 0.875em;
+    border: 2px solid var(--ink);
+    border-radius: var(--radius-full);
+    background: var(--white);
+  }
+
+  .games__color--black::before {
+    background: var(--ink);
+  }
+
+  .games__result {
+    grid-area: result;
+    justify-self: end;
+  }
+
+  .games__opening {
+    display: none;
+  }
+
+  .games__date {
+    grid-area: details;
+  }
+
+  .games__errors {
+    grid-area: errors;
+    justify-self: end;
+  }
+
+  @media (width >= 48rem) {
+    .games__tools {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .games__actions {
+      flex-direction: row;
+    }
+
+    .games__head,
+    .games__row {
+      display: grid;
+      grid-template: none / 2fr 1fr 1fr 2fr 1fr 1fr;
+      gap: var(--space-3);
+      width: 100%;
+      padding-inline: var(--space-4);
+    }
+
+    .games__head {
+      font-size: var(--text-xs);
+      font-weight: 600;
+    }
+
+    .games__row > * {
+      grid-area: auto;
+      justify-self: start;
+    }
+
+    .games__opening {
+      display: block;
+    }
+  }
+}

@@ -1,0 +1,121 @@
+{
+  "updated": "2026-12-30",
+  "fr": {
+    "intro": "En utilisant Gaffelo, tu acceptes les règles qui suivent.",
+    "sections": [
+      {
+        "title": "Le service",
+        "text": [
+          "Gaffelo relit tes parties d'échecs publiques, trouve l'erreur qui revient et te propose des exercices pour la corriger.",
+          "L'analyse est faite par un programme. Elle peut se tromper, et nous ne promettons aucun gain de classement."
+        ]
+      },
+      {
+        "title": "Ton compte",
+        "text": [
+          "Tu dois avoir 15 ans ou plus, ou l'accord d'un parent. Donne une adresse e-mail valide et garde ton mot de passe pour toi.",
+          "Relie seulement tes propres pseudos Lichess et Chess.com."
+        ]
+      },
+      {
+        "title": "L'offre gratuite",
+        "text": [
+          "20 parties relues à l'inscription, puis 5 par mois, une séance par jour, tous les puzzles et un cours par catégorie. Elle n'a pas de limite de durée."
+        ]
+      },
+      {
+        "title": "L'offre Premium",
+        "text": [
+          "5,99 € par mois, toutes taxes comprises, sans engagement. Elle ouvre 100 parties relues au départ puis chaque nouvelle partie, le choix de ton adversaire, des séances illimitées et tous les cours.",
+          "Le paiement passe par Stripe et se renouvelle chaque mois jusqu'à ce que tu arrêtes. Un mineur doit avoir l'accord d'un parent pour s'abonner."
+        ]
+      },
+      {
+        "title": "Arrêter Premium",
+        "text": [
+          "Tu peux résilier à tout moment depuis ton compte. Tu gardes Premium jusqu'à la fin du mois payé, puis tu repasses à l'offre gratuite avec tes progrès.",
+          "Tu as aussi 14 jours après ton premier paiement pour changer d'avis et être remboursé, sans donner de raison : écris à contact@gaffelo.com. Si tu supprimes ton compte, l'abonnement s'arrête aussitôt."
+        ]
+      },
+      {
+        "title": "Les règles du jeu",
+        "text": [
+          "N'utilise pas Gaffelo pendant une partie en cours : ce serait tricher. Ne surcharge pas le site, n'essaie pas de contourner ses limites et ne récupère pas ses contenus en masse.",
+          "Un compte qui ne respecte pas ces règles peut être suspendu ou fermé."
+        ]
+      },
+      {
+        "title": "Disponibilité et responsabilité",
+        "text": [
+          "Nous faisons de notre mieux pour que le site reste disponible, mais il peut être interrompu pour une mise à jour ou une panne. Il dépend aussi de Lichess et de Chess.com.",
+          "Rien ici ne retire les droits que la loi te donne en tant que consommateur."
+        ]
+      },
+      {
+        "title": "Changements et droit applicable",
+        "text": [
+          "Si ces conditions changent de façon importante, nous te préviendrons par e-mail avant. Le droit français s'applique, sans te priver des protections de ton pays de résidence."
+        ]
+      }
+    ]
+  },
+  "en": {
+    "intro": "By using Gaffelo, you accept the rules below.",
+    "sections": [
+      {
+        "title": "The service",
+        "text": [
+          "Gaffelo reviews your public chess games, finds the mistake that keeps coming back and offers exercises to fix it.",
+          "The analysis is done by a program. It can be wrong, and we promise no rating gain."
+        ]
+      },
+      {
+        "title": "Your account",
+        "text": [
+          "You must be 15 or older, or have a parent's agreement. Give a valid email address and keep your password to yourself.",
+          "Only link your own Lichess and Chess.com usernames."
+        ]
+      },
+      {
+        "title": "The free plan",
+        "text": [
+          "20 games reviewed when you sign up, then 5 a month, one session a day, all the puzzles and one course per category. It has no time limit."
+        ]
+      },
+      {
+        "title": "The Premium plan",
+        "text": [
+          "€5.99 a month, taxes included, with no commitment. It opens 100 games reviewed at the start and then every new game, the choice of your adversary, unlimited sessions and all the courses.",
+          "Payment goes through Stripe and renews every month until you stop. A minor needs a parent's agreement to subscribe."
+        ]
+      },
+      {
+        "title": "Stopping Premium",
+        "text": [
+          "You can cancel at any time from your account. You keep Premium until the end of the month you paid for, then go back to the free plan with your progress.",
+          "You also have 14 days after your first payment to change your mind and be refunded, without giving a reason: write to contact@gaffelo.com. If you delete your account, the subscription stops at once."
+        ]
+      },
+      {
+        "title": "The rules of the game",
+        "text": [
+          "Do not use Gaffelo during a game in progress: that would be cheating. Do not overload the site, try to get around its limits or copy its content in bulk.",
+          "An account that breaks these rules may be suspended or closed."
+        ]
+      },
+      {
+        "title": "Availability and liability",
+        "text": [
+          "We do our best to keep the site available, but it may be interrupted by an update or a failure. It also depends on Lichess and Chess.com.",
+          "Nothing here removes the rights the law gives you as a consumer."
+        ]
+      },
+      {
+        "title": "Changes and applicable law",
+        "text": [
+          "If these terms change in a significant way, we will tell you by email beforehand. French law applies, without depriving you of the protections of your country of residence."
+        ]
+      }
+    ]
+  }
+}

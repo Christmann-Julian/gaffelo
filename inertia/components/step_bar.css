@@ -1,0 +1,39 @@
+@layer components {
+  .step-bar {
+    display: flex;
+    flex: 1;
+    align-items: center;
+    gap: var(--space-3);
+    max-width: 28rem;
+  }
+
+  .step-bar__steps {
+    display: flex;
+    flex: 1;
+    gap: var(--space-1);
+  }
+
+  .step-bar__step {
+    flex: 1;
+    height: 0.75rem;
+    border-radius: var(--radius-full);
+    background: var(--white);
+  }
+
+  .step-bar__step--current {
+    background: var(--sun);
+  }
+
+  .step-bar__step--good {
+    background: var(--good-bright);
+  }
+
+  .step-bar__step--bad {
+    background: var(--gauge-ghost);
+  }
+
+  .step-bar__count {
+    font-weight: 700;
+    white-space: nowrap;
+  }
+}

@@ -1,0 +1,221 @@
+@layer components {
+  .board {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 1;
+    user-select: none;
+  }
+
+  .board__grid {
+    display: grid;
+    grid-template-columns: repeat(8, 1fr);
+    grid-template-rows: repeat(8, 1fr);
+    height: 100%;
+  }
+
+  .board__square {
+    position: relative;
+    min-width: 0;
+    min-height: 0;
+    cursor: default;
+  }
+
+  button.board__square {
+    cursor: pointer;
+  }
+
+  .board__square:focus-visible {
+    z-index: 2;
+    outline-offset: -3px;
+  }
+
+  .board__square--mine {
+    touch-action: none;
+  }
+
+  .board__square--light {
+    background: var(--square-light);
+  }
+
+  .board__square--dark {
+    background: var(--square-dark);
+  }
+
+  .board__square:first-child {
+    border-top-left-radius: var(--radius-m);
+  }
+
+  .board__square:nth-child(8) {
+    border-top-right-radius: var(--radius-m);
+  }
+
+  .board__square:nth-child(57) {
+    border-bottom-left-radius: var(--radius-m);
+  }
+
+  .board__square:last-child {
+    border-bottom-right-radius: var(--radius-m);
+  }
+
+  .board__square--from {
+    background: var(--square-from);
+  }
+
+  .board__square--to {
+    background: var(--square-to);
+  }
+
+  .board__square--selected,
+  .board__square--hint {
+    background: var(--sun);
+  }
+
+  .board__square--target::after {
+    content: '';
+    position: absolute;
+    inset: 36%;
+    border-radius: var(--radius-full);
+    background: var(--ink);
+    opacity: 0.45;
+  }
+
+  .board__square--pending::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    border: 0.25rem dashed var(--ink);
+    border-radius: var(--space-1);
+  }
+
+  .board__square--good::after,
+  .board__square--bad::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    border: 0.25rem solid var(--good);
+    border-radius: var(--space-1);
+  }
+
+  .board__square--bad::after {
+    border-color: var(--bad);
+  }
+
+  .board__rank,
+  .board__file {
+    position: absolute;
+    color: var(--ink);
+    font-size: clamp(0.5625rem, 1.2vw, 0.75rem);
+    font-weight: 700;
+    line-height: 1;
+  }
+
+  .board__rank {
+    top: 6%;
+    left: 6%;
+  }
+
+  .board__file {
+    right: 6%;
+    bottom: 6%;
+  }
+
+  .board__piece {
+    position: absolute;
+    inset: 6%;
+    width: 88%;
+    height: 88%;
+  }
+
+  .board__piece--dragged {
+    z-index: 5;
+    translate: var(--x) var(--y);
+    scale: 1.15;
+    pointer-events: none;
+  }
+
+  .board__square:has(.board__piece--dragged) {
+    z-index: 4;
+  }
+
+  .board__badge {
+    position: absolute;
+    z-index: 3;
+    top: -12%;
+    right: -12%;
+    display: grid;
+    place-items: center;
+    width: 46%;
+    height: 46%;
+    border: 2px solid var(--white);
+    border-radius: var(--radius-full);
+    color: var(--white);
+    font-size: clamp(0.625rem, 1.4vw, 0.875rem);
+  }
+
+  .board__badge > .move-quality {
+    width: 100%;
+    height: 100%;
+  }
+
+  .board__badge--good {
+    background: var(--good);
+  }
+
+  .board__badge--bad {
+    background: var(--bad);
+  }
+
+  .board__arrows {
+    position: absolute;
+    z-index: 2;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+  }
+
+  .board__arrow {
+    --tone: var(--bad);
+
+    stroke-linejoin: round;
+    stroke-linecap: round;
+  }
+
+  .board__arrow--good {
+    --tone: var(--good);
+  }
+
+  .board__arrow-outline {
+    fill: var(--white);
+    stroke: var(--white);
+    stroke-width: 0.22;
+  }
+
+  .board__arrow-line {
+    fill: var(--tone);
+    stroke: var(--tone);
+    stroke-width: 0.12;
+  }
+
+  .board__promotion {
+    position: absolute;
+    z-index: 6;
+    inset: 0;
+    display: grid;
+    grid-template-columns: repeat(2, 5rem);
+    place-content: center;
+    gap: var(--space-3);
+    border-radius: var(--radius-m);
+    background: rgb(31 27 75 / 70%);
+  }
+
+  .board__choice {
+    padding: var(--space-2);
+    border-radius: var(--radius-m);
+    background: var(--square-light);
+  }
+
+  .board__choice:hover {
+    background: var(--sun);
+  }
+}

@@ -1,0 +1,147 @@
+@layer pages {
+  .game__board,
+  .game__panel {
+    border-radius: var(--radius-l);
+    background: var(--white);
+  }
+
+  .game__board {
+    display: flex;
+    gap: var(--space-2);
+    align-self: start;
+    padding: var(--space-3);
+  }
+
+  .game__panel {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-4);
+    padding: var(--space-4);
+  }
+
+  .game__note {
+    display: grid;
+    align-content: start;
+    gap: var(--space-2);
+    font-size: var(--text-s);
+  }
+
+  .game__verdict {
+    display: flex;
+    align-items: center;
+    gap: var(--space-2);
+    font-size: var(--text-l);
+  }
+
+  .game__mistake {
+    padding: var(--space-3) var(--space-4);
+    border-radius: var(--radius-m);
+    background: var(--rose);
+  }
+
+  .game__note > .button {
+    justify-self: start;
+  }
+
+  .best-line {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-1) var(--space-2);
+  }
+
+  .best-line__item {
+    display: flex;
+    align-items: center;
+    gap: var(--space-1);
+  }
+
+  .best-line__move {
+    min-height: 2.125rem;
+    padding-inline: var(--space-2);
+    border-radius: var(--radius-s);
+    background: var(--mist);
+    font-weight: 600;
+  }
+
+  .best-line__move:hover {
+    background: var(--mist-dark);
+  }
+
+  .best-line__move[aria-current] {
+    background: var(--sun);
+  }
+
+  .game__controls {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-2);
+  }
+
+  .game__controls > :last-child {
+    flex: 1;
+  }
+
+  @media (width < 64rem) {
+    .game__controls {
+      order: -1;
+    }
+  }
+
+  .moves {
+    position: relative;
+    max-height: 18rem;
+    overflow-y: auto;
+  }
+
+  .moves__row {
+    display: grid;
+    grid-template-columns: 2.25rem 1fr 1fr;
+    gap: var(--space-2);
+    align-items: center;
+  }
+
+  .moves__number {
+    font-size: var(--text-xs);
+  }
+
+  .moves__move {
+    display: flex;
+    align-items: center;
+    gap: var(--space-2);
+    min-height: 2.125rem;
+    padding-inline: var(--space-3);
+    border-radius: var(--radius-s);
+    font-size: var(--text-s);
+    font-weight: 600;
+    text-align: left;
+  }
+
+  .moves__move:hover {
+    background: var(--mist);
+  }
+
+  .moves__move[aria-current] {
+    background: var(--sun);
+  }
+
+  @media (width >= 64rem) {
+    .game {
+      grid-template-columns: 1.25fr 1fr;
+    }
+
+    .game__board {
+      padding: var(--space-5);
+    }
+
+    .game__panel {
+      height: 38rem;
+      padding: var(--space-5);
+    }
+
+    .moves {
+      flex: 1;
+      min-height: 0;
+      max-height: none;
+    }
+  }
+}

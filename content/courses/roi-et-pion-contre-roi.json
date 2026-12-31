@@ -1,0 +1,86 @@
+{
+  "order": 9,
+  "category": "endgames",
+  "free": true,
+  "minElo": 800,
+  "maxElo": 1200,
+  "minutes": 8,
+  "title": {
+    "fr": "Roi et pion contre roi",
+    "en": "King and pawn versus king"
+  },
+  "steps": [
+    {
+      "fen": "8/4k3/8/8/8/4K3/4P3/8 w - - 0 1",
+      "lastMove": null,
+      "say": {
+        "fr": "Dans cette finale, le roi passe devant son pion.",
+        "en": "In this endgame, the king walks in front of its pawn."
+      },
+      "question": {
+        "fr": "Quel coup gagne ?",
+        "en": "Which move wins?"
+      },
+      "choices": ["e3e4", "e3d2", "e3f2"],
+      "answer": "e3e4",
+      "explanation": {
+        "fr": "Le roi ouvre la route, le pion suivra. S'il reste derrière, les Noirs bloquent le passage et la partie est nulle.",
+        "en": "The king leads the way, the pawn will follow. If the king stays behind, Black blocks the path and the game is drawn."
+      }
+    },
+    {
+      "fen": "2k5/8/1K6/2P5/8/8/8/8 w - - 0 1",
+      "lastMove": null,
+      "say": {
+        "fr": "Quand les rois sont face à face, celui qui doit jouer cède le passage. C'est l'opposition.",
+        "en": "When the kings stand face to face, the one to move must give way. This is the opposition."
+      },
+      "question": {
+        "fr": "Quel coup prend l'opposition ?",
+        "en": "Which move takes the opposition?"
+      },
+      "choices": ["c5c6", "b6b5", "b6c6"],
+      "answer": "b6c6",
+      "explanation": {
+        "fr": "Le roi noir doit s'écarter et ton pion passe. Avec c6, la partie est nulle.",
+        "en": "The black king has to step aside and your pawn gets through. After c6, the game is drawn."
+      }
+    },
+    {
+      "fen": "8/4k3/4P3/3K4/8/8/8/8 b - - 0 1",
+      "lastMove": null,
+      "say": {
+        "fr": "Tu défends avec les Noirs. Prépare-toi à faire face au roi blanc.",
+        "en": "You defend with Black. Get ready to face the white king."
+      },
+      "question": {
+        "fr": "Quel recul annule ?",
+        "en": "Which retreat draws?"
+      },
+      "choices": ["e7f8", "e7e8", "e7d8"],
+      "answer": "e7e8",
+      "explanation": {
+        "fr": "Recule tout droit. Si le roi blanc va en d6, tu réponds Rd8, face à lui.",
+        "en": "Step straight back. If the white king goes to d6, you answer Kd8, facing it."
+      }
+    },
+    {
+      "fen": "4k3/8/4K3/4P3/8/8/8/8 w - - 0 1",
+      "lastMove": null,
+      "say": {
+        "fr": "Ton roi est sur la sixième rangée, devant son pion : c'est gagné, quel que soit le trait.",
+        "en": "Your king is on the sixth rank, in front of its pawn: it wins, whoever is to move."
+      },
+      "question": {
+        "fr": "Quel coup libère le passage du pion ?",
+        "en": "Which move clears the way for the pawn?"
+      },
+      "choices": ["e6d6", "e6f5", "e6d5"],
+      "answer": "e6d6",
+      "explanation": {
+        "fr": "Le roi s'écarte vers l'avant et contrôle d7, e7 et d8. Le pion va avancer jusqu'au bout.",
+        "en": "The king steps aside while guarding d7 and e7. The pawn will go all the way."
+      }
+    }
+  ]
+}

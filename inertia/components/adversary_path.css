@@ -1,0 +1,57 @@
+@layer components {
+  .adversary-path__scene {
+    display: block;
+    width: 100%;
+    height: auto;
+  }
+
+  .adversary-path__scene--tall {
+    aspect-ratio: 390 / 500;
+    max-height: 34rem;
+  }
+
+  .adversary-path__scene--wide {
+    display: none;
+  }
+
+  .adversary-path__shade {
+    fill: var(--edge);
+  }
+
+  .adversary-path__step--done .adversary-path__disc {
+    fill: var(--good-bright);
+  }
+
+  .adversary-path__step--current .adversary-path__disc {
+    fill: var(--sun);
+  }
+
+  .adversary-path__step--todo .adversary-path__disc {
+    fill: var(--white);
+  }
+
+  .adversary-path__check {
+    fill: none;
+    stroke: var(--white);
+    stroke-width: 4;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+  }
+
+  .adversary-path__number {
+    fill: var(--ink);
+    font-weight: 800;
+    text-anchor: middle;
+  }
+
+  @media (width >= 64rem) {
+    .adversary-path__scene--tall {
+      display: none;
+    }
+
+    .adversary-path__scene--wide {
+      display: block;
+      height: clamp(34rem, 52vw, 46rem);
+    }
+  }
+}

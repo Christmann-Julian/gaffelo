@@ -1,0 +1,86 @@
+{
+  "order": 0,
+  "category": "openings",
+  "free": true,
+  "minElo": 800,
+  "maxElo": 1200,
+  "minutes": 12,
+  "title": {
+    "fr": "Italienne : les idées",
+    "en": "Italian Game: the ideas"
+  },
+  "steps": [
+    {
+      "fen": "r1bqkbnr/pppp1ppp/2n5/4p3/4P3/5N2/PPPP1PPP/RNBQKB1R w KQkq - 2 3",
+      "lastMove": "b8c6",
+      "say": {
+        "fr": "Dans l'Italienne, le fou vise f7, la case la plus faible des Noirs. Seul le roi la défend.",
+        "en": "In the Italian, the bishop aims at f7, Black's weakest square. Only the king defends it."
+      },
+      "question": {
+        "fr": "Quel coup place le fou face à f7 ?",
+        "en": "Which move points the bishop at f7?"
+      },
+      "choices": ["f1c4", "f1e2", "a2a3"],
+      "answer": "f1c4",
+      "explanation": {
+        "fr": "Depuis c4, le fou regarde f7 et libère la place pour roquer.",
+        "en": "From c4, the bishop looks at f7 and makes room to castle."
+      }
+    },
+    {
+      "fen": "r1bqk1nr/pppp1ppp/2n5/2b1p3/2B1P3/5N2/PPPP1PPP/RNBQK2R w KQkq - 4 4",
+      "lastMove": "f8c5",
+      "say": {
+        "fr": "Tu voudrais avancer en d4 pour occuper le centre. Il faut d'abord soutenir cette case.",
+        "en": "You want to push d4 to take the center. First, that square needs support."
+      },
+      "question": {
+        "fr": "Quel coup prépare d4 ?",
+        "en": "Which move prepares d4?"
+      },
+      "choices": ["h2h3", "a2a4", "c2c3"],
+      "answer": "c2c3",
+      "explanation": {
+        "fr": "Le pion c3 soutient d4. Si les Noirs prennent, tu reprends avec un pion et gardes le centre.",
+        "en": "The c3 pawn supports d4. If Black takes, you take back with a pawn and keep the center."
+      }
+    },
+    {
+      "fen": "r1bqk2r/pppp1ppp/2n2n2/2b5/2BPP3/5N2/PP3PPP/RNBQK2R b KQkq - 0 6",
+      "lastMove": "c3d4",
+      "say": {
+        "fr": "Tu joues les Noirs. Le pion d4 attaque ton fou, mais tu peux lui trouver une case avec échec.",
+        "en": "You play Black. The d4 pawn attacks your bishop, but it can move with check."
+      },
+      "question": {
+        "fr": "Où va le fou ?",
+        "en": "Where does the bishop go?"
+      },
+      "choices": ["c5e7", "c5b4", "c5d6"],
+      "answer": "c5b4",
+      "explanation": {
+        "fr": "L'échec gagne un temps : les Blancs doivent répondre, et ton fou reste actif.",
+        "en": "The check gains time: White has to answer, and your bishop stays active."
+      }
+    },
+    {
+      "fen": "r1bqk2r/ppp2ppp/2np1n2/2b1p3/2B1P3/2PP1N2/PP3PPP/RNBQK2R w KQkq - 0 6",
+      "lastMove": "d7d6",
+      "say": {
+        "fr": "Tes pièces sont sorties. Avant d'attaquer, pense à ton roi.",
+        "en": "Your pieces are out. Before attacking, think of your king."
+      },
+      "question": {
+        "fr": "Quel coup met ton roi à l'abri ?",
+        "en": "Which move brings your king to safety?"
+      },
+      "choices": ["e1g1", "e1f1", "e1e2"],
+      "answer": "e1g1",
+      "explanation": {
+        "fr": "Le roque protège le roi et amène la tour vers le centre, en un seul coup.",
+        "en": "Castling protects the king and brings the rook toward the center, in a single move."
+      }
+    }
+  ]
+}

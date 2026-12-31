@@ -1,0 +1,30 @@
+{
+  "verify_email": {
+    "subject": "Confirm your email",
+    "title": "Confirm your email",
+    "body": "Click the button to activate your Gaffelo account. I'm waiting for you!",
+    "button": "Confirm my email",
+    "footer": "You did not create an account? Ignore this message."
+  },
+  "reset_password": {
+    "subject": "Choose a new password",
+    "title": "It happens, even to elephants",
+    "body": "Click the button to choose a new password. The link works for 1 hour.",
+    "button": "Choose a password",
+    "footer": "You did not ask for this? Ignore this message, your password stays the same."
+  },
+  "already_registered": {
+    "subject": "You already have an account",
+    "title": "You already have an account",
+    "body": "Someone tried to create an account with your address. If it was you, log in. You can also choose a new password.",
+    "button": "Log in",
+    "footer": "It was not you? Ignore this message, nothing has changed."
+  },
+  "weekly_digest": {
+    "subject": "Your week on Gaffelo",
+    "title": "Your week on Gaffelo",
+    "body": "Sessions finished this week: {sessions}. {adversary} shows up in {count, plural, one {# game} other {# games}} out of {total}.",
+    "button": "See what comes next",
+    "footer": "To stop receiving this summary, turn off \"Weekly email\" in your account."
+  }
+}

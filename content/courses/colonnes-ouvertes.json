@@ -1,0 +1,86 @@
+{
+  "order": 8,
+  "category": "strategy",
+  "free": false,
+  "minElo": 1200,
+  "maxElo": 1600,
+  "minutes": 12,
+  "title": {
+    "fr": "Colonnes ouvertes",
+    "en": "Open files"
+  },
+  "steps": [
+    {
+      "fen": "r4rk1/pp3ppp/2p5/8/8/2P5/PP1R1PPP/R5K1 w - - 0 1",
+      "lastMove": null,
+      "say": {
+        "fr": "Deux tours sur la même colonne se soutiennent.",
+        "en": "Two rooks on the same file support each other."
+      },
+      "question": {
+        "fr": "Quel coup double les tours ?",
+        "en": "Which move doubles the rooks?"
+      },
+      "choices": ["h2h3", "a1d1", "a1b1"],
+      "answer": "a1d1",
+      "explanation": {
+        "fr": "Doublées sur la colonne d, tes tours en prennent le contrôle.",
+        "en": "Doubled on the d-file, your rooks take control of it."
+      }
+    },
+    {
+      "fen": "r5k1/pp3ppp/2p5/8/8/2P5/PP3PPP/R3R1K1 w - - 0 1",
+      "lastMove": null,
+      "say": {
+        "fr": "Une colonne ouverte sert à entrer dans le camp adverse.",
+        "en": "An open file is a way into the enemy camp."
+      },
+      "question": {
+        "fr": "Quel coup entre sur la septième rangée ?",
+        "en": "Which move enters the seventh rank?"
+      },
+      "choices": ["e1e7", "e1e2", "h2h3"],
+      "answer": "e1e7",
+      "explanation": {
+        "fr": "En e7, la tour attaque b7 et enferme le roi sur sa rangée.",
+        "en": "On e7, the rook attacks b7 and locks the king on its rank."
+      }
+    },
+    {
+      "fen": "r4rk1/pp3ppp/2p5/8/8/2P5/PP3PPP/3RR1K1 b - - 0 1",
+      "lastMove": null,
+      "say": {
+        "fr": "Tu joues les Noirs. Les tours blanches tiennent les deux colonnes ouvertes.",
+        "en": "You play Black. The white rooks hold both open files."
+      },
+      "question": {
+        "fr": "Quel coup conteste la colonne e ?",
+        "en": "Which move contests the e-file?"
+      },
+      "choices": ["h7h5", "a7a5", "f8e8"],
+      "answer": "f8e8",
+      "explanation": {
+        "fr": "On ne laisse pas une colonne ouverte sans réponse : propose l'échange.",
+        "en": "Do not leave an open file unanswered: offer the trade."
+      }
+    },
+    {
+      "fen": "6k1/5ppp/8/8/8/8/5PPP/3R2K1 w - - 0 1",
+      "lastMove": null,
+      "say": {
+        "fr": "Le roi noir est enfermé derrière ses trois pions.",
+        "en": "The black king is locked behind its three pawns."
+      },
+      "question": {
+        "fr": "Où mène la colonne d ?",
+        "en": "Where does the d-file lead?"
+      },
+      "choices": ["h2h3", "d1d8", "d1d7"],
+      "answer": "d1d8",
+      "explanation": {
+        "fr": "La tour descend en d8 : c'est le mat du couloir. Pense à ouvrir une case à ton propre roi.",
+        "en": "The rook goes to d8: back-rank mate. Remember to give your own king an escape square."
+      }
+    }
+  ]
+}

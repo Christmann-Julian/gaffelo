@@ -1,0 +1,69 @@
+@layer components {
+  .move-quality {
+    --disc: var(--good);
+    --glyph: var(--white);
+
+    flex: none;
+    width: 1.375em;
+    height: 1.375em;
+  }
+
+  .move-quality--brilliant {
+    --disc: var(--violet);
+  }
+
+  .move-quality--great {
+    --disc: var(--night-soft);
+  }
+
+  .move-quality--good {
+    --disc: var(--mint);
+    --glyph: var(--good);
+  }
+
+  .move-quality--book {
+    --disc: var(--lavender);
+    --glyph: var(--ink);
+  }
+
+  .move-quality--inaccuracy {
+    --disc: var(--sun);
+    --glyph: var(--ink);
+  }
+
+  .move-quality--mistake {
+    --disc: var(--orange);
+    --glyph: var(--ink);
+  }
+
+  .move-quality--miss {
+    --disc: var(--peach);
+    --glyph: var(--bad);
+  }
+
+  .move-quality--blunder {
+    --disc: var(--bad);
+  }
+
+  .move-quality__disc {
+    fill: var(--disc);
+  }
+
+  .move-quality__glyph {
+    fill: none;
+    stroke: var(--glyph);
+    stroke-width: 2.2;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+  }
+
+  .move-quality--best .move-quality__glyph {
+    fill: var(--glyph);
+    stroke-width: 1;
+  }
+
+  .move-quality--book .move-quality__glyph,
+  .move-quality--excellent .move-quality__glyph {
+    stroke-width: 1.7;
+  }
+}

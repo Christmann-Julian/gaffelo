@@ -1,0 +1,86 @@
+{
+  "order": 5,
+  "category": "tactics",
+  "free": false,
+  "minElo": 1000,
+  "maxElo": 1400,
+  "minutes": 11,
+  "title": {
+    "fr": "Clouages utiles",
+    "en": "Useful pins"
+  },
+  "steps": [
+    {
+      "fen": "4k3/ppp2ppp/2q5/8/8/2N5/PPP1BPPP/R5K1 w - - 0 1",
+      "lastMove": null,
+      "say": {
+        "fr": "Une pièce clouée ne peut pas quitter la ligne, car son roi est derrière.",
+        "en": "A pinned piece cannot leave the line, because its king is behind."
+      },
+      "question": {
+        "fr": "Quel coup cloue la dame ?",
+        "en": "Which move pins the queen?"
+      },
+      "choices": ["e2d3", "e2b5", "e2f3"],
+      "answer": "e2b5",
+      "explanation": {
+        "fr": "En b5, le fou cloue la dame sur le roi. Le cavalier c3 le défend.",
+        "en": "On b5, the bishop pins the queen to the king. The c3 knight defends it."
+      }
+    },
+    {
+      "fen": "r3k2r/ppp1qppp/8/8/8/8/PPP2PPP/R4RK1 w kq - 0 1",
+      "lastMove": null,
+      "say": {
+        "fr": "La dame et le roi noirs sont sur la même colonne.",
+        "en": "The black queen and king are on the same file."
+      },
+      "question": {
+        "fr": "Quel coup en profite ?",
+        "en": "Which move takes advantage of it?"
+      },
+      "choices": ["f1e1", "f1d1", "h2h3"],
+      "answer": "f1e1",
+      "explanation": {
+        "fr": "La tour e1 cloue la dame. Elle peut prendre la tour, mais tu la reprends.",
+        "en": "The rook on e1 pins the queen. It can take the rook, but you take it back."
+      }
+    },
+    {
+      "fen": "r3k2r/ppp2ppp/2n5/1B6/3P4/8/PPP2PPP/R3K2R w KQkq - 0 1",
+      "lastMove": null,
+      "say": {
+        "fr": "Le cavalier c6 est cloué. Une pièce clouée s'attaque avec un pion.",
+        "en": "The knight on c6 is pinned. Attack a pinned piece with a pawn."
+      },
+      "question": {
+        "fr": "Quel coup gagne le cavalier ?",
+        "en": "Which move wins the knight?"
+      },
+      "choices": ["b5c6", "a2a3", "d4d5"],
+      "answer": "d4d5",
+      "explanation": {
+        "fr": "Le pion d5 attaque le cavalier, qui ne peut pas fuir.",
+        "en": "The d5 pawn attacks the knight, which cannot run away."
+      }
+    },
+    {
+      "fen": "rn1qkbnr/ppp2ppp/3p4/4p3/3PP1b1/5N2/PPP2PPP/RNBQKB1R w KQkq - 1 4",
+      "lastMove": "c8g4",
+      "say": {
+        "fr": "Ton cavalier f3 est cloué sur la dame. Regarde pourtant ce que vaut le pion e5.",
+        "en": "Your knight on f3 is pinned to the queen. Still, look at the e5 pawn."
+      },
+      "question": {
+        "fr": "Quel coup profite du centre ?",
+        "en": "Which move uses the center?"
+      },
+      "choices": ["a2a3", "d4e5", "h2h4"],
+      "answer": "d4e5",
+      "explanation": {
+        "fr": "Après dxe5, si le pion reprend, les dames s'échangent et ton cavalier libéré prend e5.",
+        "en": "After dxe5, if the pawn takes back, queens are traded and your freed knight takes e5."
+      }
+    }
+  ]
+}

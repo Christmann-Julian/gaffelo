@@ -1,0 +1,20 @@
+@layer components {
+  .analysis-notice {
+    width: 100%;
+  }
+
+  .analysis-notice:empty {
+    position: absolute;
+  }
+
+  .analysis-notice__card {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--space-3);
+    padding: var(--space-3) var(--space-4);
+    border-radius: var(--radius-m);
+    background: var(--sky);
+  }
+}

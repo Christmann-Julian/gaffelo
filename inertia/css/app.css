@@ -1,0 +1,4 @@
+/* The order of the layers is set in resources/views/inertia_layout.edge */
+@import './reset.css' layer(reset);
+@import './tokens.css' layer(tokens);
+@import './base.css' layer(base);

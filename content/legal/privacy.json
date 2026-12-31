@@ -1,0 +1,121 @@
+{
+  "updated": "2026-12-30",
+  "fr": {
+    "intro": "Voici ce que Gaffelo garde sur toi, pourquoi, et comment tout effacer.",
+    "sections": [
+      {
+        "title": "Ce que tu nous donnes",
+        "text": [
+          "Ton adresse e-mail, ton mot de passe (enregistré sous une forme illisible, jamais en clair), ton prénom si tu le souhaites, ta langue et ton fuseau horaire.",
+          "Ton pseudo Lichess ou Chess.com. Nous ne demandons jamais le mot de passe de ces sites."
+        ]
+      },
+      {
+        "title": "Ce que nous ajoutons",
+        "text": [
+          "Tes parties publiques, leur analyse, tes séances, tes puzzles, tes cours et tes progrès.",
+          "Ton adresse IP sert un court moment à limiter les abus, par exemple trop d'essais de connexion."
+        ]
+      },
+      {
+        "title": "Pourquoi",
+        "text": [
+          "Pour te fournir le service : trouver ton adversaire, préparer tes séances et suivre tes progrès. C'est l'exécution du contrat passé avec toi.",
+          "Pour protéger le site, ce qui est notre intérêt légitime. Pour t'envoyer le résumé de la semaine ou nos nouveautés, seulement si tu l'as choisi. Tu peux changer d'avis dans ton compte."
+        ]
+      },
+      {
+        "title": "Avec qui",
+        "text": [
+          "Tes données ne sont ni vendues ni louées. Il n'y a ni publicité ni mesure d'audience.",
+          "Lichess et Chess.com reçoivent le pseudo que tu veux analyser. Si tu prends Premium, Stripe gère le paiement : il reçoit ton e-mail et ta carte, que nous ne voyons jamais. Un prestataire peut acheminer nos e-mails."
+        ]
+      },
+      {
+        "title": "Combien de temps",
+        "text": [
+          "Compte et progrès : jusqu'à la suppression de ton compte. Analyse faite sans compte : 30 jours. Liens reçus par e-mail : effacés 7 jours après leur expiration.",
+          "Preuves de paiement : le temps exigé par la comptabilité, 10 ans en France, sans lien avec ton compte une fois celui-ci supprimé. Sauvegardes : 30 jours."
+        ]
+      },
+      {
+        "title": "Cookies",
+        "text": [
+          "Seulement ceux qui font marcher le site : ta connexion, la protection des formulaires, ta langue et le lien vers ton analyse si tu n'as pas de compte. C'est pourquoi aucun bandeau ne te demande ton accord."
+        ]
+      },
+      {
+        "title": "Tes droits",
+        "text": [
+          "Tu peux consulter, corriger, récupérer et effacer tes données. Dans ton compte, « Télécharger mes données » te donne une copie et « Supprimer mon compte » efface tout, sauf les preuves de paiement.",
+          "Tu peux aussi t'opposer à un usage ou en demander la limitation en écrivant à contact@gaffelo.com, et t'adresser à la CNIL (cnil.fr) si tu penses que tes droits ne sont pas respectés."
+        ]
+      },
+      {
+        "title": "Si tu as moins de 15 ans",
+        "text": [
+          "Il te faut l'accord d'un parent pour créer un compte. Un parent peut demander l'effacement du compte de son enfant à contact@gaffelo.com."
+        ]
+      }
+    ]
+  },
+  "en": {
+    "intro": "Here is what Gaffelo keeps about you, why, and how to erase it all.",
+    "sections": [
+      {
+        "title": "What you give us",
+        "text": [
+          "Your email address, your password (stored in an unreadable, hashed form, never in clear), your first name if you wish, your language and your time zone.",
+          "Your Lichess or Chess.com username. We never ask for your password on those sites."
+        ]
+      },
+      {
+        "title": "What we add",
+        "text": [
+          "Your public games, their analysis, your sessions, your puzzles, your courses and your progress.",
+          "Your IP address is used for a short time to limit abuse, such as too many login attempts."
+        ]
+      },
+      {
+        "title": "Why",
+        "text": [
+          "To provide the service: find your adversary, prepare your sessions and follow your progress. This is the performance of our contract with you.",
+          "To protect the site, which is our legitimate interest. To send you the weekly summary or our news, only if you chose to receive them. You can change your mind in your account."
+        ]
+      },
+      {
+        "title": "With whom",
+        "text": [
+          "Your data is neither sold nor rented. There is no advertising and no audience tracking.",
+          "Lichess and Chess.com receive the username you want to analyse. If you take Premium, Stripe handles the payment: it receives your email and your card, which we never see. A provider may deliver our emails."
+        ]
+      },
+      {
+        "title": "For how long",
+        "text": [
+          "Account and progress: until you delete your account. Analysis made without an account: 30 days. Links received by email: erased 7 days after they expire.",
+          "Proof of payment: as long as accounting rules require, 10 years in France, with no link to your account once it is deleted. Backups: 30 days."
+        ]
+      },
+      {
+        "title": "Cookies",
+        "text": [
+          "Only those that make the site work: your login, the protection of forms, your language and the link to your analysis if you have no account. This is why no banner asks for your consent."
+        ]
+      },
+      {
+        "title": "Your rights",
+        "text": [
+          "You can see, correct, retrieve and erase your data. In your account, “Download my data” gives you a copy and “Delete my account” erases everything except proof of payment.",
+          "You can also object to a use or ask to restrict it by writing to contact@gaffelo.com, and contact the French authority, the CNIL (cnil.fr), or the one in your country if you think your rights are not respected."
+        ]
+      },
+      {
+        "title": "If you are under 15",
+        "text": [
+          "You need a parent's agreement to create an account. A parent can ask for their child's account to be erased at contact@gaffelo.com."
+        ]
+      }
+    ]
+  }
+}

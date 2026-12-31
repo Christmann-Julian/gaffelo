@@ -1,0 +1,19 @@
+@layer pages {
+  .kept {
+    display: flex;
+    align-items: center;
+    gap: var(--space-3);
+    width: 100%;
+    padding: var(--space-3) var(--space-4);
+    border-radius: var(--radius-m);
+    background: var(--mist);
+    font-size: var(--text-s);
+    font-weight: 600;
+  }
+
+  .kept__face {
+    flex: none;
+    width: 3rem;
+    height: 3rem;
+  }
+}
